@@ -1,5 +1,3 @@
-KEEP
-
 # IR35 'Off Payroll' worked example
 _This is a worked example to add on to the Off-Payroll/IR35 line items into the Corporation Tax (CT) return._
 
