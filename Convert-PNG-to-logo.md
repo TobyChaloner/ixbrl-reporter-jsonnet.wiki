@@ -9,7 +9,8 @@ sudo apt install imagemagick
 ```
 convert my_logo.png PNG:- | base64 | tr -d "\r\n" | awk '{print "\"data:image/png;base64,"$1"\""}'> real_world\logo.jsonnet
 ```
-_replace my_logo.png with your file_
+_replace my_logo.png with your file_\
+Assumes your data is in a sub-directory called 'real-world'
 
 # Notes
 The image can have an alpha channel (see through)
