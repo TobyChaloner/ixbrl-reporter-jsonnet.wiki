@@ -6,7 +6,7 @@ This is based on the Corporate Tax return produced by HMRC's own tool (which the
 
 ## Overview. 
 
-Needing to add line items onto the corperation tax (CT) return, which were seen in the 'HMRC tool generated return', to report IR35 caught turnover and expenses (costs).  Having discovered the HMRC xrbl tags than need to associated against these line items. Having discovered the xrpl-reporter tags associated with the HMRC xrbl tags. Having told xrbl-reporter that it needs to output these tags and in which CT section to output them. Having told xrbl reporter in which GNUCASH accounts the associated information is to be retrieved from.
+Needing to add line items onto the corperation tax (CT) return, which were seen in the 'HMRC tool generated return', to report IR35 caught turnover and expenses (costs).  Having discovered the HMRC xrbl tags than need to associated against these line items. Having discovered the xrpl-reporter tags associated with the HMRC xrbl tags. Having told xrbl-reporter that it needs to output these tags and in which CT section to output them. Having told xrbl reporter in which GnuCash accounts the associated information is to be retrieved from.
 
 
 
@@ -18,7 +18,7 @@ I need to add these tags into the file to do. Within the array **to do**.
 
 I then need to map the tag to the account I'm storing the information in in GNU cache. 
 
-Naturally I then need to populate GNU cache with the information.
+Naturally I then need to populate GnuCash with the information.
 
 # note
 
