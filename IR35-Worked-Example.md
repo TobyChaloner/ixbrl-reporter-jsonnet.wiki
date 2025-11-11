@@ -25,3 +25,15 @@ Naturally I then need to populate GnuCash with the information.
 I think I need to maintain an example set of account so I can use them to post XPS from
 
 .
+# xrbl tags
+## Off-Payroll (IR35) line items
+
+The following tags look sensible for Gross, net and deductions where the maths is Gross = (net + deductions)
+1. taxonomy/ct-dpl.jsonnet:        "gross-turnover-off-payroll-working": "ct-comp:GrossTurnoverOffPayrollWorking",
+1. taxonomy/ct-dpl.jsonnet:        "net-turnover-off-payroll-working": "ct-comp:NetTurnoverOffPayrollWorking",
+1. taxonomy/ct-dpl.jsonnet:        "tax-nic-deductions-off-payroll-working": "ct-comp:TaxNICDeductionsOffPayrollWorking",
+
+Does my interpretation look sensible (have I missed anything obvious)
+
+Looking at this, I saw in my accounts generated via the HMRC online tool that there was a tick box checked to admit that Off Payroll (IR35) applied.  What value would I put in to this field, it looks like a boolean?
+taxonomy/ct-dpl.jsonnet:        "off-payroll-working-applicable": "ct-comp:OffPayrollWorkingApplicable",
