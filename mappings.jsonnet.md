@@ -3,8 +3,8 @@ There are two elements:
  maps lines to Gnucash accounts
 Mapping Gnucash "Income/Interest Income" to a line on the P&L called interest-received
 ```
-	"interest-received": [
-	    "Income:Interest Income"
+	"main-income": [
+	    "Revenue:Sales"
 	],
 ```
 Mapping Gnucash "Expenses/Administration and office expenses" to a line on the P&L called office
@@ -34,10 +34,12 @@ Here we are declaring that salaries and salaries-expense both derive from the su
  maps groups/sums to input computations.
 ```
 	turnover: [
+	    "main-income",
 ...
 	],
 
 	"ct-turnover": [
+	    "main-income",
 ...
 	],
 
