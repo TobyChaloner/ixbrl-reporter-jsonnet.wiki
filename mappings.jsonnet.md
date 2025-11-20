@@ -1,5 +1,5 @@
 There are two elements: 
-### line_inputs
+## line_inputs
  maps lines to Gnucash accounts
 Mapping Gnucash "Income/Interest Income" to a line on the P&L called interest-received
 ```
@@ -30,5 +30,21 @@ Here we are declaring that salaries and salaries-expense both derive from the su
 	    "Expenses:Payroll Expenses:Gifts and Trivial Benefits",
 	],
 ```
-### composite_inputs
+## compound_inputs
  maps groups/sums to input computations.
+```
+	turnover: [
+...
+	],
+
+	"ct-turnover": [
+...
+	],
+
+	"total-costs": [
+...
+	],
+	"ct-trading-profits-raw": [
+...
+	],
+```
