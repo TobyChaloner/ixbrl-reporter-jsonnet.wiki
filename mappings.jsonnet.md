@@ -18,6 +18,17 @@ Declaring a line on the P&L called pensions that will be 0.00
 	pensions: [
 	],
 ```
+Here we are declaring that salaries and salaries-expense both derive from the sum of two Gnucash accounts
+```
+	salaries: [
+	    "Expenses:Payroll Expenses:Salaries and wages",
+	    "Expenses:Payroll Expenses:Gifts and Trivial Benefits",
+	],
 
+	"salaries-expense": [
+	    "Expenses:Payroll Expenses:Salaries and wages",
+	    "Expenses:Payroll Expenses:Gifts and Trivial Benefits",
+	],
+```
 ### composite_inputs
  maps groups/sums to input computations.
