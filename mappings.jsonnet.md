@@ -42,6 +42,9 @@ Here we are declaring that salaries and salaries-expense both derive from the su
 	],
 
 	"total-costs": [
+	    "salaries",
+	    "pensions",
+	    "office",
 ...
 	],
 	"ct-trading-profits-raw": [
