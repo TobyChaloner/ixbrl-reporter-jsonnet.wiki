@@ -1,7 +1,7 @@
 There are two elements: 
 ## line_inputs
  maps lines to Gnucash accounts
-Mapping Gnucash "Income/Interest Income" to a line on the P&L called interest-received
+Mapping Gnucash "Revenue/Sales" to a tag called main-income.  This does not automatically include it on the final report
 ```
 	"main-income": [
 	    "Revenue:Sales"
