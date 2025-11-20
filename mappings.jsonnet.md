@@ -1,7 +1,8 @@
 There are two elements: 
 ## line_inputs
  maps lines to Gnucash accounts
-Mapping Gnucash "Revenue/Sales" to a tag called main-income.  This does not automatically include it on the final report
+Mapping Gnucash "Revenue/Sales" to a tag called main-income.\
+This does not automatically include it on the **Detailed Profit-and-Loss** page
 ```
 	"main-income": [
 	    "Revenue:Sales"
@@ -31,7 +32,8 @@ Here we are declaring that salaries and salaries-expense both derive from the su
 	],
 ```
 ## compound_inputs
- maps groups/sums to input computations.
+ maps groups/sums to input computations.\
+Looks like any tag mentioned here appears on the **Detailed Profit-and-Loss** page
 ```
 	turnover: [
 	    "main-income",
