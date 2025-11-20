@@ -16,7 +16,7 @@ My goal is to report off payroll income and outgoings expenses under the IR35 ta
 # Errors
 
 # First
-
+```
 y_accounts/accts-ct.jsonnet -J ../ixbrl-reporter-jsonnet  > accts-ct.json
 RUNTIME ERROR: Dependency error A
 	../ixbrl-reporter-jsonnet/lib/computations.libsonnet:(50:8)-(56:41)	function <anonymous>
@@ -37,3 +37,4 @@ RUNTIME ERROR: Dependency error A
 	../ixbrl-reporter-jsonnet/lib/base.libsonnet:(165:13)-(171:7)	object <anonymous>
 	During manifestation	
 make: *** [Makefile:30: accts-ct.json] Error 1
+```
