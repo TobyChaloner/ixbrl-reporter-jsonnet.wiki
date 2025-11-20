@@ -53,3 +53,9 @@ Here we are declaring that salaries and salaries-expense both derive from the su
 ...
 	],
 ```
+## Notes	
+Tags that are a single word do not need to be quoted, but ones with a '-' do.  eg
+```
+salaries: [
+"salaries-expense": [
+```
