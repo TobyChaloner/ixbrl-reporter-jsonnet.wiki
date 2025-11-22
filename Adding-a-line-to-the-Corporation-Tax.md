@@ -9,7 +9,7 @@ HMRC want to have ixrbl tags to show the calculations.
 I want to provide them with ixrbl tagged figures to show return figures.
 
 * identifier - the ixbrl-reporter-jsonnet ID of the line to be added to the output corporation tax report.
-* segment - ???
+* segment(x,y) - is a lookup in ixbrl-reporter-jsonnet/taxonomy/ct-dpl.jsonnet
 * taxonomy - 
 * sign-reversed - 
 * ixbrl tag - 
