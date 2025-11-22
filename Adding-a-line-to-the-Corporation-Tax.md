@@ -17,3 +17,4 @@ I want to provide them with ixrbl tagged figures to show return figures.
 * item 1-50 - differentiates (by placing lines in separate dimensions) lines that are related to the same ixbrl tag.
 * computation - the calculation, which account it accumulates into, the year it takes pounds pence transactions from.
 the segment which is??
+* dpl - Detailed Profit & Loss
