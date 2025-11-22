@@ -18,3 +18,12 @@ I want to provide them with ixrbl tagged figures to show return figures.
 * computation - the calculation, which account it accumulates into, the year it takes pounds pence transactions from.
 the segment which is??
 * dpl - Detailed Profit & Loss
+
+# Need to add a line to the P&L and separately associate the line with and xrbl tag
+Found the following in taxonomy/ct-dpl.jsonnet: \
+"tax-nic-deductions-off-payroll-working": "ct-comp:TaxNICDeductionsOffPayrollWorking",\
+The description suggests that I need to report the accumulation of both the OPW NI and OPW TAX on the same line.
+
+1. Define the internal identifier for this line eg "opw-tax-ni"
+1. define the human readable label for this line eg "Off Payroll TAX NI Deduction"
+1. 
