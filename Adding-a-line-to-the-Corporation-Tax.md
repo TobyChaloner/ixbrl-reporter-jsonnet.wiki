@@ -10,7 +10,7 @@ I want to provide them with ixrbl tagged figures to show return figures.
 
 * identifier - the ixbrl-reporter-jsonnet ID of the line to be added to the output corporation tax report.
 <details>
-<summary>segment</summary>
+<summary>segment(map, map-key) - associate a dimension with an identity </summary>
 
 segment(x,y) - is a lookup in ixbrl-reporter-jsonnet/taxonomy/ct-dpl.jsonnet\
 eg `.segment("expense-type", "administrative-expenses")` \
