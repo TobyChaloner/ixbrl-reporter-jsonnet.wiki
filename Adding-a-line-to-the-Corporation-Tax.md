@@ -13,7 +13,7 @@ I want to provide them with ixrbl tagged figures to show return figures.
 <summary>segment</summary>
 
 segment(x,y) - is a lookup in ixbrl-reporter-jsonnet/taxonomy/ct-dpl.jsonnet\
-eg `.segment("expense-type", "administrative-expenses")`\
+eg `.segment("expense-type", "administrative-expenses")`
 performs a look up on the following
 
 ```
