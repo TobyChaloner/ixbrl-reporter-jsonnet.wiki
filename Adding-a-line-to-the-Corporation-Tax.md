@@ -7,3 +7,7 @@ I have the NI in a Gnucash account.
 
 HMRC want to have ixrbl tags to show the calculations.
 I want to provide them with ixrbl tagged figures to show return figures.
+
+* identifier - the ixbrl-reporter-jsonnet ID of the line to be added to the output corporation tax report.
+* computation - the calculation, which account it accumulates into, the year it takes pounds pence transactions from.
+the segment which is??
