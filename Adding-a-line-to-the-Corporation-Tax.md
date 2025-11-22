@@ -9,7 +9,26 @@ HMRC want to have ixrbl tags to show the calculations.
 I want to provide them with ixrbl tagged figures to show return figures.
 
 * identifier - the ixbrl-reporter-jsonnet ID of the line to be added to the output corporation tax report.
-* segment(x,y) - is a lookup in ixbrl-reporter-jsonnet/taxonomy/ct-dpl.jsonnet
+<details>
+<summary>segment</summary>
+
+segment(x,y) - is a lookup in ixbrl-reporter-jsonnet/taxonomy/ct-dpl.jsonnet\
+eg `.segment("expense-type", "administrative-expenses")`\
+performs a look up on the following
+
+```
+        "expense-type": {
+            "dimension": "dpl:ExpenseTypeDimension",
+            "map": {
+                "cost-of-sales": "dpl:CostSales",
+                "distribution-costs": "dpl:DistributionCosts",
+                "administrative-expenses": "dpl:AdministrativeExpenses"
+            }
+        },
+```
+This appears to associate more detailed information with an ixbrl tag
+</details>
+
 * taxonomy - 
 * sign-reversed - 
 * ixbrl tag - 
