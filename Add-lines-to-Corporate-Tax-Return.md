@@ -39,3 +39,5 @@ RUNTIME ERROR: Dependency error A
 make: *** [Makefile:30: accts-ct.json] Error 1
 ```
 The above happens following a mappings *tag* having been added to *line_inputs*.  And then at the point when this tag is added to any  compound_inputs eg 	"total-costs"
+
+the bit that you're missing is to define the computation.  That happens in comps.jsonnet or comps-ct.jsonnet...
