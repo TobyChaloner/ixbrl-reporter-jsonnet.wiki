@@ -8,6 +8,24 @@ I have the NI in a Gnucash account.
 HMRC want to have ixrbl tags to show the calculations.
 I want to provide them with ixrbl tagged figures to show return figures.
 
+<details>
+<summary></summary>
+</details>
+
+<details>
+<summary>sign reversal - expenses</summary>
+
+being an expense means it should be iXBRL tagged as a positive value even though it's "negative" (money leaving the account).  So, it needs to be sign-reversed...
+```
+.include_sign_reverse({
+            ...
+            "off-payroll-working-expenses": true,
+        ...
+    }),
+```
+</details>
+
+
 * identifier - the ixbrl-reporter-jsonnet ID of the line to be added to the output corporation tax report.
 <details>
 <summary>segment(map, map-key) - associate a dimension with an identity </summary>
