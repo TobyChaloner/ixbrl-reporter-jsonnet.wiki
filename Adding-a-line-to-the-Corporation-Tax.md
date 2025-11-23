@@ -13,6 +13,12 @@ I want to provide them with ixrbl tagged figures to show return figures.
 </details>
 
 <details>
+<summary>taxonomy - The ‘dictionaries’ containing the unique XBRL tags</summary>
+The taxonomy (list) has elements (descriptions of tags).<br>
+<a href="https://www.gov.uk/government/publications/xbrl-tagging-when-what-and-how-to-tag">HMRC xbrl-tagging-when-what-and-how-to-tag</a>
+</details>
+
+<details>
 <summary>sign reversal - expenses</summary>
 HMRC want expenses, reported through iXRBL, to have a positive value.  Gnucash stores expenses as a negative number. <p>
 in file <strong>ixbrl-reporter-jsonnet/taxonomy/ct-dpl.jsonnet</strong>: <br>  
@@ -57,11 +63,10 @@ performs a look up on the following
 This appears to associate more detailed information with an ixbrl tag
 </details>
 
-* taxonomy - 
-
 <details>
 <summary>ixbrl tag - inline eXtensible Business Reporting Language (iXBRL)</summary>
-
+HMRC: Corporation Tax customers will have to file their Company Tax returns online, with accounts and computations in Inline eXtensible Business Reporting Language (iXBRL) format.<br>
+The taxonomy (list) has elements (descriptions of tags).<br>
 <a href="https://www.gov.uk/government/publications/xbrl-tagging-when-what-and-how-to-tag">HMRC xbrl-tagging-when-what-and-how-to-tag</a>
 
 </details>
@@ -72,7 +77,7 @@ This appears to associate more detailed information with an ixbrl tag
   * dpl item range 1-16
 * computation - the calculation, which account it accumulates into, the year it takes pounds pence transactions from.
 the segment which is??
-* dpl - Detailed Profit & Loss
+* dpl - Detailed Profit & Loss account
 
 # Need to add a line to the P&L and separately associate the line with and xrbl tag
 Found the following in taxonomy/ct-dpl.jsonnet: \
