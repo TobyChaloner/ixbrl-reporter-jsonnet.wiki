@@ -8,6 +8,8 @@ I have the NI in a Gnucash account.
 HMRC want to have ixrbl tags to show the calculations.
 I want to provide them with ixrbl tagged figures to show return figures.
 
+## Terms and Concepts
+
 <details>
 <summary></summary>
 </details>
