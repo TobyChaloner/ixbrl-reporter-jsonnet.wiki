@@ -13,6 +13,12 @@ I want to provide them with ixrbl tagged figures to show return figures.
 </details>
 
 <details>
+<summary>minimum iXBRL tagging list</summary>
+HMRC publishes various Taxonomies (lists of iXBRL tags) for things like dpl, uk-core etc.<br>
+If you have a line item which corresponds to a tag in the minimum list, it must be tagged, but if the item is in the extended list.  Then tagging is optional.  The is set out in <a href="https://www.gov.uk/government/publications/xbrl-tagging-when-what-and-how-to-tag">HMRC xbrl-tagging-when-what-and-how-to-tag</a>
+</details>
+
+<details>
 <summary>taxonomy - The ‘dictionaries’ containing the unique XBRL tags</summary>
 The taxonomy (list) has elements (descriptions of tags).<br>
 <a href="https://www.gov.uk/government/publications/xbrl-tagging-when-what-and-how-to-tag">HMRC xbrl-tagging-when-what-and-how-to-tag</a>
