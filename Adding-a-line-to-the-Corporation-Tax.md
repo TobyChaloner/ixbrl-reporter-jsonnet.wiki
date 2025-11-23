@@ -14,12 +14,22 @@ I want to provide them with ixrbl tagged figures to show return figures.
 
 <details>
 <summary>sign reversal - expenses</summary>
+HMRC want expenses, reported through iXRBL, to have a positive value.  Gnucash stores expenses as a negative number. <p>
+in file <strong>ixbrl-reporter-jsonnet/taxonomy/ct-dpl.jsonnet</strong>: <br>  
+All commonly used expense account identifiers are listed.  Any identity in this set will have its sign reversed, so it changes from a negative number to a positive number.
 
-being an expense means it should be iXBRL tagged as a positive value even though it's "negative" (money leaving the account).  So, it needs to be sign-reversed...
+```
+    "sign-reversed": {
+        "accountancy": true,
+        "administrative-expenses": true,
+        ...
+    },
+```
+When adding a new expense, it should be included in the above set, using the function include_sign_reverse(...).  eg
 ```
 .include_sign_reverse({
             ...
-            "off-payroll-working-expenses": true,
+            "opw-tax-ni": true,
         ...
     }),
 ```
@@ -48,8 +58,14 @@ This appears to associate more detailed information with an ixbrl tag
 </details>
 
 * taxonomy - 
-* sign-reversed - 
-* ixbrl tag - 
+
+<details>
+<summary>ixbrl tag - inline eXtensible Business Reporting Language (iXBRL)</summary>
+
+<a href="https://www.gov.uk/government/publications/xbrl-tagging-when-what-and-how-to-tag">HMRC xbrl-tagging-when-what-and-how-to-tag</a>
+
+</details>
+
 * dimension - 
 * item - differentiates (by placing lines in separate dimensions) lines that are related to the same ixbrl tag.
   * ct item range 1-8
