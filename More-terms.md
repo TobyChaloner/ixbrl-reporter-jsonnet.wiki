@@ -1,3 +1,10 @@
+# territory
+When should one declare territory against a line?
+<details>
+<summary>uk</summary>
+</details>
+
+
 # business-type
 When should one declare business-type against a line?
 <details>
