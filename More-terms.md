@@ -1,5 +1,7 @@
+# items
+<details>
+<summary>Anonymous dimension</summary>
 
-Anonymous dimension
 The only technical innovation in the DPL taxonomies is the introduction of an ‘anonymous’ dimension,
 the ‘Detailed analysis’ dimension. Aside from the ‘Total items’ default tag, this contains the tags ‘Item
 1’ through to ‘Item 40’. The dimension may be used with any line item tag in the DPL taxonomies. It
@@ -7,17 +9,26 @@ allows users to tag individual data items for which no specific tag exists in th
 
 (Detailed Profit and Loss XBRL Taxonomies – User Guide)[https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf]
 Section 3.1
+</details>
 
 
-Detailed analysis dimension
+<details>
+<summary>Detailed analysis dimension</summary>
+
 See Anonymous dimension
+</details>
 
-Item1 tag
+<details>
+<summary>Item1 tag</summary>
+
 See Anonymous dimension
+</details>
 
 
 
-Hypercubes
+<details>
+<summary>Hypercubes</summary>
+
 There are 2 hypercubes.
 We are only likely to be interested in the ‘Detailed profit and loss [Hypercube]’.
 
@@ -26,11 +37,15 @@ The two Hypercubes for Detailed P&L data are ‘Detailed profit and loss [Hyperc
 
 (Detailed Profit and Loss XBRL Taxonomies – User Guide)[https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf]
 Section 3.2
+</details>
 
-dimension tags
+<details>
+<summary>dimension tags</summary>
+
 Each Hypercube has its own set of 'dimension tags'.  Some useful ones are:-
 
 * Activity eg ‘Mining and quarrying’
 * Expense type - This distinguishes, where required, between cost of sales, distribution costs and administrative expenses.
 * Detailed analysis - The use of this ‘anonymous’ dimension enables the tagging of information for which no specific tag exists in the DPL taxonomies.
+</details>
 
