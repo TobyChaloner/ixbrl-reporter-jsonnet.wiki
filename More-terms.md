@@ -1,3 +1,18 @@
+# business-type
+When should one declare business-type against a line?
+<details>
+<summary>trade</summary>
+</details>
+
+<details>
+<summary>management-expenses</summary>
+</details>
+
+<details>
+<summary>company</summary>
+</details>
+
+
 # items
 <details>
 <summary>Anonymous dimension</summary>
