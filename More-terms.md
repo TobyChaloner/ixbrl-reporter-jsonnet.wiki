@@ -7,7 +7,7 @@ the ‘Detailed analysis’ dimension. Aside from the ‘Total items’ default 
 1’ through to ‘Item 40’. The dimension may be used with any line item tag in the DPL taxonomies. It
 allows users to tag individual data items for which no specific tag exists in the DPL taxonomy.
 
-(Detailed Profit and Loss XBRL Taxonomies – User Guide)[https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf]
+<a href="https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf">Detailed Profit and Loss XBRL Taxonomies – User Guide</a>
 Section 3.1
 </details>
 
@@ -35,8 +35,7 @@ We are only likely to be interested in the ‘Detailed profit and loss [Hypercub
 Detailed P&L data must only be tagged with dimension tags from dimensions contained in the Detailed P&L Hypercubes.
 The two Hypercubes for Detailed P&L data are ‘Detailed profit and loss [Hypercube]’ and ‘Detailed profit and loss account reserve [Hypercube]’. (The latter Hypercube is only in the GAAP DPL taxonomy.)
 
-(Detailed Profit and Loss XBRL Taxonomies – User Guide)[https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf]
-Section 3.2
+<a href="https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf">Detailed Profit and Loss XBRL Taxonomies – User Guide</a> Section 3.2
 </details>
 
 <details>
