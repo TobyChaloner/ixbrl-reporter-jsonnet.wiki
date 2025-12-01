@@ -28,7 +28,7 @@ I think I need to maintain an example set of account so I can use them to post X
 # xrbl tags
 ## Off-Payroll (IR35) line items
 
-The following tags look sensible for Gross, net and deductions where the maths is Gross = (net + deductions)
+The following tags look sensible for Gross, net and deductions where the maths is net = (Gross - Deductions)
 1. taxonomy/ct-dpl.jsonnet:        "gross-turnover-off-payroll-working": "ct-comp:GrossTurnoverOffPayrollWorking",
 1. taxonomy/ct-dpl.jsonnet:        "net-turnover-off-payroll-working": "ct-comp:NetTurnoverOffPayrollWorking",
 1. taxonomy/ct-dpl.jsonnet:        "tax-nic-deductions-off-payroll-working": "ct-comp:TaxNICDeductionsOffPayrollWorking",
