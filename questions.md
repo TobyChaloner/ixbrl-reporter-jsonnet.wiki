@@ -36,5 +36,5 @@ DPL when is an Expense a trade Expense
 	    "entertaining",  # ENTS
 
 	"ct-trading-profits-raw": [
-	    "adjustments-entertaining",  # ENTS
+	    "adjustments-entertaining",  # ENTS  // is this a typo ???
 ```
