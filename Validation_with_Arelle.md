@@ -7,7 +7,7 @@ Not sure how well it validates, but it is a great help.
 In Arelle, having loaded your xhtml; eg accts-ct.xhtml
 Navigate Tools->Validation->Validate
 
-## Missing Dimensions
+## Missing Dimensions "dimensionally not valid"
 This is about the following message produced by Validation
 ```
 [xbrldie:PrimaryItemDimensionallyInvalidError] Fact ct-comp:AdjustmentsDepreciation context ctxt-17 dimensionally not valid - accts-ct.xhtml 328
@@ -35,8 +35,12 @@ was changed to
 	.in_year()
 	.reverse_sign()
 //	.segment("business-name", "metadata.business.company-name")
-//	.segment("business-type", "trade")
+	.segment("business-type", "trade")
 	.segment("loss-reform", "post-loss-reform")
-//	.segment("territory", "uk")
-,
+	.segment("territory", "uk"),
 ```
+The result of Validation, then produced the 
+```
+ct-comp:AdjustmentsDepreciation context ctxt-17 dimensionally not valid - accts-ct.xhtml
+```
+Validation message.
