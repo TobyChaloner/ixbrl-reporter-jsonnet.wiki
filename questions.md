@@ -13,7 +13,12 @@ DPL when is an Expense a trade Expense
 
 # Possible errors
 
+
+
 ## real- example
+
+### Is there a typo on adjustments-entertainment or adjustments-entertaining
+
 ```
 	.include_tags({
 	    "adjustments-entertainment": "ct-comp:AdjustmentsEntertaining",  // typo ????
