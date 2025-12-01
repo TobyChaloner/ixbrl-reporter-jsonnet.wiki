@@ -11,3 +11,30 @@ DPL when is an Expense a company Expense
 * "business-type": "trade"
 DPL when is an Expense a trade Expense
 
+# Possible errors
+
+## real- example
+```
+	.include_tags({
+	    "adjustments-entertainment": "ct-comp:AdjustmentsEntertaining",  // typo ????
+
+	.include_sign_reverse({
+	    "adjustments-entertainment": false,  // is this a typo ??? See "adjustments-entertaining",
+
+```
+
+```
+
+	entertaining: [
+	    "Expenses:Entertainment"
+	],
+	
+	"adjustments-entertaining": [
+	    "Expenses:Entertainment"
+	],
+	"total-costs": [
+	    "entertaining",  # ENTS
+
+	"ct-trading-profits-raw": [
+	    "adjustments-entertaining",  # ENTS
+```
