@@ -9,7 +9,7 @@ This is based on the Corporate Tax return produced by HMRC's own tool (which the
 Needing to add line items onto the corperation tax (CT) return, which were seen in the 'HMRC tool generated return', to report IR35 caught turnover and expenses (costs).  Having discovered the HMRC xrbl tags than need to associated against these line items. Having discovered the xrpl-reporter tags associated with the HMRC xrbl tags. Having told xrbl-reporter that it needs to output these tags and in which CT section to output them. Having told xrbl reporter in which GnuCash accounts the associated information is to be retrieved from.
 
 ## Bottom line
-The UK HMRC does not attempt double taxation.  On the basis that the client must collect PAYE and NI taxes, and the moneys paid are net of tax, I prefer the DLA Directors Loan Account approach.  Keeping anything in this account net of tax, so can be distributed.  
+The UK HMRC does not want to apply double taxation, they also want to collect all that they should.  On the basis that the client must collect PAYE and NI taxes, and the moneys paid are net of tax, I prefer the DLA Directors Loan Account approach.  Keeping anything in this account net of tax, so can be distributed.  
 The 'HMRC tool generated return' nicely separated the inputs and outputs which were under OPW from 'Income and Expenses'. Using this ixbrl-reporter tool the OPW inputs and outputs are mixed with 'Income and Expenses'.  Since under OPW (IR35) rules the formulae 'Gross Turnover OPW' - 'Deductions from gross turnover... - (this is salary + PAYE + NI)' = 0 in theory; the Corporation Tax able income (assuming no other trading) will be zero.  The end result is the same.
 
 ## Working backwards. 
