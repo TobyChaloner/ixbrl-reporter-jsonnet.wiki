@@ -41,4 +41,7 @@ Looking at this, I saw in my accounts generated via the HMRC online tool that th
 taxonomy/ct-dpl.jsonnet:        "off-payroll-working-applicable": "ct-comp:OffPayrollWorkingApplicable",
 
 Resources
-[off-payroll-worked-example](https://www.accountingweb.co.uk/any-answers/off-payroll-worked-example) - Accountants having a discussion.
+* [off-payroll-worked-example](https://www.accountingweb.co.uk/any-answers/off-payroll-worked-example) - Accountants having a discussion.
+* [OPW how the worker accounts for and reports monies drawn from their intermediary](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10030)
+* [OPW prevention of double taxation](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10024)
+* [OPW public sector information](https://www.gov.uk/government/publications/off-payroll-working-in-the-public-sector-reform-of-the-intermediaries-legislation-technical-note/off-payroll-working-in-the-public-sector-reform-of-the-intermediaries-legislation-information-for-agents)
