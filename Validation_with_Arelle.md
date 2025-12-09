@@ -7,6 +7,8 @@ Not sure how well it validates, but it is a great help.
 In Arelle, having loaded your xhtml; eg accts-ct.xhtml
 Navigate Tools->Validation->Validate
 
+# Arelle reported Validation errors
+
 ## Missing Dimensions "dimensionally not valid"
 This is about the following message produced by Validation
 ```
