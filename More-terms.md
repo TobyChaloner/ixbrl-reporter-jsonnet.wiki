@@ -1,3 +1,14 @@
+
+<details>
+<summary>Taxonomy schema</summary>
+A taxonomy is a means to hierachically classify a series of related decomposable concepts.
+
+The schema defines how these are to be communicated/represented.
+
+Have a google of Taxonomy and schema
+</details>
+
+
 # territory
 When should one declare territory against a line?
 <details>
