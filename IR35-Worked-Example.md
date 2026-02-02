@@ -39,6 +39,7 @@ Does my interpretation look sensible (have I missed anything obvious)
 
 Looking at this, I saw in my accounts generated via the HMRC online tool that there was a tick box checked to admit that Off Payroll (IR35) applied.  What value would I put in to this field, it looks like a boolean?
 taxonomy/ct-dpl.jsonnet:        "off-payroll-working-applicable": "ct-comp:OffPayrollWorkingApplicable",
+* See [Adding-a-constant-value]
 
 Resources
 * [off-payroll-worked-example](https://www.accountingweb.co.uk/any-answers/off-payroll-worked-example) - Accountants having a discussion.
