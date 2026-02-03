@@ -17,7 +17,7 @@ figures are declared in
 comment out the include and the OffPayroll values.
 
 # Research
-in accts-ct.jsonnet, it loads from ixbrl-reporter-jsonnet/
+in accts-ct.jsonnet, it loads (from folder ixbrl-reporter-jsonnet/)
 ```
 local l = import "lib/uk-corptax.libsonnet";
 ```
@@ -34,4 +34,6 @@ base + {
             obj.element(c),
 
 ```
+Tactically adding an off-payroll-.... copy of the above should allow a page to be defined.
+
 
