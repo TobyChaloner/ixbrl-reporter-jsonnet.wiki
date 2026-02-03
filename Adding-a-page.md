@@ -67,4 +67,8 @@ The library itself is located in ixbrl-reporter-jsonnet/lib/uk-corptax
 ## Tactically
  adding an off-payroll-.... copy of the above successfully allowed a page to be defined.
 
-
+## Still unsure of
+in accts-ct.jsonnet seen
+```
+.replace_worksheet("rnd", {
+```
