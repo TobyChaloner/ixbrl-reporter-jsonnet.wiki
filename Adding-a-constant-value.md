@@ -36,8 +36,18 @@ commented out rnd... and appended.
     }
 }
 ```
-Success, it had value true and when set false - it had value false.
+## Output
+Success, 
+1. The xhtml visible in a viewer it had value true and when set false - it had value false.  
+2. Viewing the file in arelle showed 
 
+In tab "Fact Table"
+> ct02 - UK Trade
+> > UK trade
+> > > UK trade
+> > > > Off Payroll Working
+
+The value true/false in the current year.
 
 
 # Notes on things
