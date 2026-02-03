@@ -79,3 +79,7 @@ Each Hypercube has its own set of 'dimension tags'.  Some useful ones are:-
 * Detailed analysis - The use of this ‘anonymous’ dimension enables the tagging of information for which no specific tag exists in the DPL taxonomies.
 </details>
 
+
+monetary tag
+* It can be a fact,
+* It can be a computation that is added to an accounting figure
