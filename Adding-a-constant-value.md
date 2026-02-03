@@ -1,6 +1,54 @@
 In this case, there was the need to declare something as having been agreed.
 This is about adding a declaration to the _front-page_.
 
+Motivation was to add the OffPayrollWorkingApplicable declaration to the Corporate Tax submission.
+
+
+in 
+xbrl-reporter/taxonomy/ct-dpl.yaml: 
+there is the declaration
+```
+off-payroll-working-applicable: ct-comp:OffPayrollWorkingApplicable
+```
+
+## ixbrl-reporter-jsonnet/lib/uk-corptax/front-page.libsonnet
+
+Copied existing _"id": "partner-in-a-firm",_
+and Appended
+```
+		    {
+			"id": "off-payroll-working-applicable",
+			"description": "Off Payroll Working Applicable",
+			"field": "-",
+			"context": "report-period",
+			"kind": "config-bool",
+			"key": "metadata.tax.off-payroll-working-applicable"
+		    },
+```
+
+## in my_accounts/metadata-ct.jsonnet
+
+commented out rnd... and appended.
+```
+//	"rnd-additional-notification-submitted": true,
+	"off-payroll-working-applicable": true,
+    }
+}
+```
+Success, it had value true and when set false - it had value false.
+
+
+
+# Notes on things
+## ixbrl-reporter-jsonnet/lib/uk-corptax/front-page.libsonnet
+* id - *is this unique?*
+* field - number from CT600 or "-" for nothing obvious
+* kind - config-bool converts 'Yes' to true, or true to true
+* Key - eg "metadata.tax.off-payroll-working-applicable" from off-payroll-working-applicable: ct-comp:OffPayrollWorkingApplicable
+
+
+# Garbage below
+
 ## in meta data file
 tags and their value can be added to the end of the **tax** structure
 
