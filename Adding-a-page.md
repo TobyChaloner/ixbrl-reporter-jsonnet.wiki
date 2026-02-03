@@ -65,6 +65,6 @@ base + {
 The library itself is located in ixbrl-reporter-jsonnet/lib/uk-corptax
 
 ## Tactically
- adding an off-payroll-.... copy of the above should allow a page to be defined.
+ adding an off-payroll-.... copy of the above successfully allowed a page to be defined.
 
 
