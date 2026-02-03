@@ -16,4 +16,22 @@ figures are declared in
 ## to disable the page 
 comment out the include and the OffPayroll values.
 
+# Research
+in accts-ct.jsonnet, it loads from ixbrl-reporter-jsonnet/
+```
+local l = import "lib/uk-corptax.libsonnet";
+```
+in ixbrl-reporter-jsonnet/lib/uk-corptax.libsonnet
+
+it defines components, for example
+```
+base + {
+    components:: {
+...
+        "research-dev-enhanced-expenditure"(c)::
+            local obj =
+                import "uk-corptax/research-dev-enhanced-expenditure.libsonnet";
+            obj.element(c),
+
+```
 
