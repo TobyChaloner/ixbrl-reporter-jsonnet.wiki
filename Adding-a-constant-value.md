@@ -58,7 +58,11 @@ The value true/false in the current year.
 * Key - eg "metadata.tax.off-payroll-working-applicable" from off-payroll-working-applicable: ct-comp:OffPayrollWorkingApplicable
 
 
+# Template
 
+example-ct/example-ct.json 
+
+was used as a template to progress from.
 
 # Garbage below
 
