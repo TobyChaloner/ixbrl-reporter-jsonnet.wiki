@@ -60,7 +60,7 @@ The value true/false in the current year.
 
 # Template
 
-example-ct/example-ct.json 
+ixbrl-reporter-jsonnet/real-world
 
 was used as a template to progress from.
 
