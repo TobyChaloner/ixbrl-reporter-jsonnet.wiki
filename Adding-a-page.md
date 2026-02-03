@@ -93,3 +93,7 @@ in accts-ct.jsonnet seen
 .replace_worksheet("rnd", {
 ```
 Though this seems to be related to a different page.
+
+
+# field values
+[2025 CT600 reference](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3)
