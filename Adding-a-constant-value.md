@@ -63,6 +63,8 @@ The value true/false in the current year.
 ixbrl-reporter-jsonnet/real-world
 
 was used as a template to progress from.
+* IXBRL_REPORTER_JSONNET_GIT_VER=v1.2.1
+* IXBRL_REPORTER_GIT_VER=v1.2.0
 
 # Garbage below
 
