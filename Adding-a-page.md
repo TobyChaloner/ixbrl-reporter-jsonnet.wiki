@@ -20,7 +20,13 @@ comment out the include and the OffPayroll values.
 
 ## looking at real-world/real-world/corptax.jsonnet
 This pulls in the example page that is wanted ("research-dev-enhanced-expenditure")
+
+It also pulls in the definition uk-corptax.libsonnet, which defines research-dev-enhanced-expenditure
 ```
+local l = import "lib/uk-corptax.libsonnet";
+
+...
+
 // This block defines the report structure.  
 local elts = {
 
@@ -42,10 +48,6 @@ local elts = {
                },
 ```
 
-## in accts-ct.jsonnet, it loads (from folder ixbrl-reporter-jsonnet/)
-```
-local l = import "lib/uk-corptax.libsonnet";
-```
 ## in ixbrl-reporter-jsonnet/lib/uk-corptax.libsonnet
 
 it defines components, for example
@@ -59,6 +61,7 @@ base + {
             obj.element(c),
 
 ```
-Tactically adding an off-payroll-.... copy of the above should allow a page to be defined.
+## Tactically
+ adding an off-payroll-.... copy of the above should allow a page to be defined.
 
 
