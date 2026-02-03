@@ -3,7 +3,8 @@ This is about adding a declaration to the _front-page_.
 
 Motivation was to add the OffPayrollWorkingApplicable declaration to the Corporate Tax submission.
 
-
+# Changes
+## Research
 in 
 xbrl-reporter/taxonomy/ct-dpl.yaml: 
 there is the declaration
