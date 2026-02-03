@@ -1,4 +1,5 @@
 In this case, there was the need to declare something as having been agreed.
+This is about adding a declaration to the _front-page_.
 
 ## in meta data file
 tags and their value can be added to the end of the **tax** structure
