@@ -12,8 +12,28 @@ boolean is set in ....
 
 figures are declared in
 
+## Where to set fixed values
 
-## to disable the page 
+in metadata-ct.jsonnet
+```
+{
+...
+    "tax": {
+...
+	"off-payroll-working-applicable": true,
+    }
+}
+```
+The above is used by 
+```
+		    {
+			"id": "off-payroll-working-applicable",
+...
+			"key": "metadata.tax.off-payroll-working-applicable"
+		    },
+```
+
+# to disable the page 
 comment out the include and the OffPayroll values.
 
 # Research
