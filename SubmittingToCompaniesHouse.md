@@ -35,9 +35,11 @@ Check the following are set
 "presenter-id" is ?
 "Your Companies House personal code" - is used where?
 
+Tip: _state.json_ is important as its contains a counter.  It should be stored safely with your config and preserved as it gets updated
+
 ```
 source .venv/bin/activate
-python -m ch_filing  -c ../my-accounts/ch-filing-config.json --get-company-data
+python -m ch_filing  -c ../my-accounts/ch-filing-config.json --state ../my-accounts/state.json  --get-company-data
 ```
 
 ## submitting accounts to Companies House
