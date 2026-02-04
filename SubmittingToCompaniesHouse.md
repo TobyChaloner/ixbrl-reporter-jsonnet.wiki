@@ -6,7 +6,16 @@ copy config.json from companies-house-filing/   I called it ch-filing-config.jso
 Edit it
 
 All dates are today
-
+```
+source .venv/bin/activate
+python -m ch_filing  -c ../my-accounts/ch-filing-config.json --get-company-data
+```
+### Errors
+```
+Exception: Authorisation Failure
+Check your configuration to ensure the company number, and authentication code are correct.
+```
+The above is pretty self explanatory, though on a positive note: it did mean the python ran, and a connection was attempted.
 
 ## Tactics
 * Avoid editing the download from github of the submission code (by having config.json in a different location).
