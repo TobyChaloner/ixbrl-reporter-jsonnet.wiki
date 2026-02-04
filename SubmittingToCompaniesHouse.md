@@ -1,4 +1,10 @@
 
+# Authentication - obtaining 
+
+[Link to how to apply for presenter ID and authentication value](https://www.gov.uk/guidance/apply-to-file-with-companies-house-using-software)
+
+# Process
+
 Assuming you have your accounts.xhtml in a directory called my_accounts/
 
 copy config.json from companies-house-filing/   I called it ch-filing-config.json.  NB we will use an argument to identify it to the tool.
@@ -6,10 +12,16 @@ copy config.json from companies-house-filing/   I called it ch-filing-config.jso
 Edit it
 
 All dates are today
+
+"presenter-id" is ?
+"Your Companies House personal code" - is used where?
+
 ```
 source .venv/bin/activate
 python -m ch_filing  -c ../my-accounts/ch-filing-config.json --get-company-data
 ```
+
+
 ### Errors
 ```
 Exception: Authorisation Failure
