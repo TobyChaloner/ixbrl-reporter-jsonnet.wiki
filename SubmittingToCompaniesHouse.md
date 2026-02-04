@@ -3,8 +3,10 @@
 
 [Link to how to apply for presenter ID and authentication value](https://www.gov.uk/guidance/apply-to-file-with-companies-house-using-software)
 * Follow the wizard, My need did not require a credit account
-    presenter ID
-    presenter code
+  * presenter ID
+  * presenter code
+
+An email will arrive with the above
 
 # Process
 
@@ -48,9 +50,12 @@ The above is pretty self explanatory, though on a positive note: it did mean the
 ```
 Exception: Invalid testmode selected. You must use a test efiling presenter account and set the test mode.
 ```
-The above does indicate that authorisation succeeded
+The above does indicate that authorisation succeeded.
 
-
+Set
+```
+    "test-flag": "0",
+```
 ## Tactics
 * Avoid editing the download from github of the submission code (by having config.json in a different location).
 
