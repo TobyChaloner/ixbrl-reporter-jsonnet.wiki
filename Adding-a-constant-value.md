@@ -38,7 +38,7 @@ commented out rnd... and appended.
 ```
 ## Output
 Success, 
-1. The xhtml visible in a viewer it had value true and when set false - it had value false.  
+1. In a web browser the xhtml contained the value and it could be set to true or false.  
 2. Viewing the file in arelle showed 
 
 In tab "Fact Table"
@@ -47,7 +47,7 @@ In tab "Fact Table"
 > > > UK trade
 > > > > Off Payroll Working
 
-The value true/false in the current year.
+The value (in the current year) was able to be set to true or false.
 
 
 # Notes on things
