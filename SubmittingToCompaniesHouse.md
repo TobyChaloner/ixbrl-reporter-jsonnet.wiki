@@ -15,6 +15,19 @@ copy config.json from companies-house-filing/   I called it ch-filing-config.jso
 Edit it
 
 All dates are today
+```
+    "_comment": "These dates should all be today",
+    "made-up-date": "2026-02-04",
+    "date-signed": "2026-02-04",
+    "date": "2026-02-04",
+```
+Check the following are set
+```
+    "test-flag": "0",
+    "package-reference": "4047",
+```
+
+
 
 "presenter-id" is ?
 "Your Companies House personal code" - is used where?
