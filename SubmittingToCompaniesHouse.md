@@ -16,7 +16,11 @@ copy config.json from companies-house-filing/   I called it ch-filing-config.jso
 
 Edit it
 
-All dates are today
+## Initial test - get company info
+
+For get-company-data, made-up-date has to be set to today's date.
+
+So All dates are set to today
 ```
     "_comment": "These dates should all be today",
     "made-up-date": "2026-02-04",
@@ -38,6 +42,11 @@ Check the following are set
 source .venv/bin/activate
 python -m ch_filing  -c ../my-accounts/ch-filing-config.json --get-company-data
 ```
+
+## submitting accounts to Companies House
+
+made-up-date is best set to the date the accounts were signed to - the end of the period.
+
 
 
 ### Errors
