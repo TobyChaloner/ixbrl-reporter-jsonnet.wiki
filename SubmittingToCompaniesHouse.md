@@ -18,14 +18,11 @@ Edit it
 
 ## Initial test - get company info
 
-For get-company-data, made-up-date has to be set to today's date.
+For get-company-data, **made-up-date** has to be set to today's date.
 
-So All dates are set to today
+The other dates don't seem to matter
 ```
-    "_comment": "These dates should all be today",
     "made-up-date": "2026-02-04",
-    "date-signed": "2026-02-04",
-    "date": "2026-02-04",
 ```
 Check the following are set
 ```
