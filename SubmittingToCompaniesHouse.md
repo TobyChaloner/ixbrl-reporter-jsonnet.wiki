@@ -48,13 +48,14 @@ made-up-date is best set to the date the accounts were signed to - the end of th
 
 ### Errors
 ```
-Exception: Authorisation Failure
+* Exception: Authorisation Failure
+
 Check your configuration to ensure the company number, and authentication code are correct.
 ```
 The above is pretty self explanatory, though on a positive note: it did mean the python ran, and a connection was attempted.
 
 ```
-Exception: Invalid testmode selected. You must use a test efiling presenter account and set the test mode.
+* Exception: Invalid testmode selected. You must use a test efiling presenter account and set the test mode.
 ```
 The above does indicate that authorisation succeeded.
 
@@ -62,6 +63,14 @@ Set
 ```
     "test-flag": "0",
 ```
+* Exception: Request date must be today's date or before 30/06/2016
+
+Set the made-up-date to today
+```
+    "made-up-date": "2026-02-04",
+```
+
+
 ## Tactics
 * Avoid editing the download from github of the submission code (by having config.json in a different location).
 
