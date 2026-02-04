@@ -66,19 +66,3 @@ was used as a template to progress from.
 * IXBRL_REPORTER_JSONNET_GIT_VER=v1.2.1
 * IXBRL_REPORTER_GIT_VER=v1.2.0
 
-# Garbage below
-
-## in meta data file
-tags and their value can be added to the end of the **tax** structure
-
-## Why the tax section:
-The tax section states the following...
-> tax: Corporation tax specific information including UTR and financial year periods
-```
-    "tax": {
-        "utr": "8596148860",
-...
-        "rnd-claim-notification-submitted": true,
-        "rnd-additional-notification-submitted": true
-    }
-```
