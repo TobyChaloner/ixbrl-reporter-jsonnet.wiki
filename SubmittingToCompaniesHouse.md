@@ -32,6 +32,12 @@ Check your configuration to ensure the company number, and authentication code a
 ```
 The above is pretty self explanatory, though on a positive note: it did mean the python ran, and a connection was attempted.
 
+```
+Exception: Invalid testmode selected. You must use a test efiling presenter account and set the test mode.
+```
+The above does indicate that authorisation succeeded
+
+
 ## Tactics
 * Avoid editing the download from github of the submission code (by having config.json in a different location).
 
