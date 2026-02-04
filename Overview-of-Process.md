@@ -5,7 +5,7 @@ This process will result in the
 
 # High level steps
 * Prepare accounts in _gnucash_ book-keeping / accounting software tool
-* Prepare and produce an output from [ixbrl-reporter-jsonnet](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet) and [ixbrl-reporter](https://github.com/cybermaggedon/ixbrl-reporter)
+* Prepare and produce an xhtml output from [ixbrl-reporter-jsonnet](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet) and [ixbrl-reporter](https://github.com/cybermaggedon/ixbrl-reporter)
 * Submit to Companies House using [companies-house-filing](https://github.com/cybermaggedon/companies-house-filing) tool
 * Submit Corporation Tax CT600 using [ct600](https://github.com/cybermaggedon/ct600) tool
 
