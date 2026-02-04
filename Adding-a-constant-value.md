@@ -1,10 +1,8 @@
-In this case, there was the need to declare something as having been agreed.
-This is about adding a declaration to the _front-page_.
+There was the need to declare something as having been agreed.
 
-Motivation was to add the OffPayrollWorkingApplicable declaration to the Corporate Tax submission.
+Motivation was to add the OffPayrollWorkingApplicable=true declaration to the Corporate Tax submission _front-page_.
 
-# Changes
-## Research
+# Observation
 in 
 xbrl-reporter/taxonomy/ct-dpl.yaml: 
 there is the declaration
@@ -12,7 +10,9 @@ there is the declaration
 off-payroll-working-applicable: ct-comp:OffPayrollWorkingApplicable
 ```
 
+# Changes
 ## ixbrl-reporter-jsonnet/lib/uk-corptax/front-page.libsonnet
+_To add the place holder onto the front page_
 
 Copied existing _"id": "partner-in-a-firm",_
 and Appended
@@ -28,6 +28,7 @@ and Appended
 ```
 
 ## in my_accounts/metadata-ct.jsonnet
+_to set the value to true or false_
 
 commented out rnd... and appended.
 ```
