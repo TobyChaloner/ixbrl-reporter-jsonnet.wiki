@@ -19,6 +19,9 @@ Assuming your data is in a different directory eg ../my-accounts.
 
 Assuming ixbrl-parse is in ../ixbrl-parse
 
+Assuming that the CT600.pdf in ct600-fill is the latest from [HMRC page with the CT600 form](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3)
+
+
 ```
 cd ct600
 export PYTHONPATH=../ixbrl-parse//:$PYTHONPATH
