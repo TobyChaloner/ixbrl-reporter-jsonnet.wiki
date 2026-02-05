@@ -16,9 +16,16 @@ Need to install [ixbrl-parse](https://github.com/cybermaggedon/ixbrl-parse)
 
 ```
 git clone git@github.com:cybermaggedon/ixbrl-parse.git ixbrl-parse
+```
+linux
+```
     export PYTHONPATH=$/path/to/ixbrl-parse//:$PYTHONPATH
-    # Windows
-    #set PYTHONPATH=C:\path\to\dirWithScripts\;%PYTHONPATH%
+```
+
+Windows
+
+```
+    set PYTHONPATH=C:\path\to\dirWithScripts\;%PYTHONPATH%
 ```
 
 ### ModuleNotFoundError: No module named 'number_parser'
