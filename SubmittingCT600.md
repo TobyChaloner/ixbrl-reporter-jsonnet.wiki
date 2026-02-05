@@ -10,3 +10,8 @@ git clone git@github.com:cybermaggedon/ct600.git ct600
 
 ## Error message
 ``` ModuleNotFoundError: No module named 'ixbrl_parse' ```
+
+## Versions used
+* ixbrl-parse 0.10.1
+* ct600 1.4.2
+
