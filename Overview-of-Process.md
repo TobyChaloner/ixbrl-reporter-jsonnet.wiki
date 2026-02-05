@@ -4,7 +4,7 @@ This process will result in the
 * The HMRC Corporate Tax submission CT600.
 
 # High level steps
-* Prepare accounts in _gnucash_ book-keeping / accounting software tool
+* Prepare accounts in _GnuCash_ book-keeping / accounting software tool
 * Prepare and produce corporation-tax (ct) xhtml file
 * Prepare and produce accounts (Companies House) xhtml file
 * Submit to Companies House 
