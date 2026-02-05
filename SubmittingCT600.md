@@ -23,7 +23,19 @@ git clone git@github.com:cybermaggedon/ixbrl-parse.git ixbrl-parse
 
 ### ModuleNotFoundError: No module named 'number_parser'
 * [install number-parser](https://pypi.org/project/number-parser/)
-
+```
+pip install number-parser
+```
+### ModuleNotFoundError: No module named 'rdflib'
+https://pypi.org/project/rdflib/
+```
+pip install rdflib
+```
+### ModuleNotFoundError: No module named 'aiohttp'
+https://pypi.org/project/aiohttp/
+```
+pip install aiohttp
+```
 ## Versions used
 * ixbrl-parse 0.10.1
 * ct600 1.4.2
