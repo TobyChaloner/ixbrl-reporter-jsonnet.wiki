@@ -40,7 +40,9 @@ python scripts/ct600-fill --input ../my-accounts/form-values.yaml --output ../ou
 Assuming that the CT600.pdf in ct600-fill is the latest from [HMRC page with the CT600 form (2026)](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3)
 
 
-Note ct600-fill uses a spec.json which has PDF xy coords for the position of the fields on the form
+Note ct600-fill uses a spec.json which has PDF xy coords for the position of the fields on the form. 
+The Y values are from the bottom of the page.  
+If they are annoyingly out, tweak them manyally using spec.json.  Subtracting 1 or 2 is often enough.
 
 ## Error message
 
