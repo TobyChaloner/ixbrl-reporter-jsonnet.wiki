@@ -4,7 +4,7 @@ This relates to Companies with contracts, are caught under the IR35 legislation.
 
 A set of accounts produced by HMRCs own wizard in 2024.
 
-In the Detailed Profit and Loss
+In the Corporation Tax _Detailed Profit and Loss_
 
 Gross turnover from inside OPW engagements: 123,456.00
 Deductions from gross turnover from inside OPW engagements: 123,456.00
