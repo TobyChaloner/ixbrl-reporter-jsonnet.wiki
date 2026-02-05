@@ -29,7 +29,7 @@ pip install PyPDF2
 export PYTHONPATH=.//:$PYTHONPATH
 pip install reportlab
 cd ct600-fill
-python scripts/ct600-fill --input ../my-accounts/form-values.yaml --output output.pdf
+python scripts/ct600-fill --input ../my-accounts/form-values.yaml --output ../output.pdf
 ```
 
 
