@@ -21,6 +21,13 @@ export PYTHONPATH=../ixbrl-parse//:$PYTHONPATH
 python -m ct600 --computations ../my-accounts/accts-ct.xhtml --output-form-values > ../my-accounts/form-values.yaml
 ```
 
+## Verification 
+Using the viewer ct600-fill
+```
+git clone git@github.com:cybermaggedon/ct600-fill.git ct600-fill
+```
+
+
 ## Error message
 
 
