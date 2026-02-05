@@ -8,6 +8,15 @@ git clone git@github.com:cybermaggedon/ct600.git ct600
 ## Dependencies
 * [ixbrl-parse](https://github.com/cybermaggedon/ixbrl-parse)
 
+## Running
+Run in the ct600 directory.
+
+Assuming your data is in a different directory eg ../my-accounts
+```
+cd ct600
+python -m ct600 --computations ../my-accounts/accts-ct.xhtml --output-form-values > ../my-accounts/form-values.yaml
+```
+
 ## Error message
 
 
