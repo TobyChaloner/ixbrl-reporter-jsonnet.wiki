@@ -35,14 +35,16 @@ pip install PyPDF2
 export PYTHONPATH=.//:$PYTHONPATH
 pip install reportlab
 cd ct600-fill
-python scripts/ct600-fill --input ../my-accounts/form-values.yaml --output ../output.pdf
+python scripts/ct600-fill --ct600 ../my-accounts/CT600.pdf --spec ../my-accounts/spec.json --input ../my-accounts/form-values.yaml --output ../output.pdf
 ```
-Assuming that the CT600.pdf in ct600-fill is the latest from [HMRC page with the CT600 form (2026)](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3)
+Assuming that the CT600.pdf in ct600-fill is the latest from [HMRC page with the CT600 form (2026)](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3) and it has been downloaded to ../my-accounts/
+
+Assuming spec.json has been copied from ct600-fill to  ../my-accounts/ and any tweaks to improve readability added.
 
 
-Note ct600-fill uses a spec.json which has PDF xy coords for the position of the fields on the form. 
+Note spec.json is used to map CT600 entries to xy coords in the pdf.  
 The Y values are from the bottom of the page.  
-If they are annoyingly out, tweak them manyally using spec.json.  Subtracting 1 or 2 is often enough.
+If they are annoyingly out, tweak them manually using spec.json.  Subtracting 1 or 2 is often enough.
 
 ## Error message
 
