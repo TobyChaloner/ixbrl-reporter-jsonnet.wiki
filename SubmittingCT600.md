@@ -25,6 +25,7 @@ python -m ct600 --computations ../my-accounts/accts-ct.xhtml --output-form-value
 Using the viewer ct600-fill
 ```
 git clone git@github.com:cybermaggedon/ct600-fill.git ct600-fill
+pip install PyPDF2
 ```
 
 
