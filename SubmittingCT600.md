@@ -11,7 +11,10 @@ git clone git@github.com:cybermaggedon/ct600.git ct600
 ## Running
 Run in the ct600 directory.
 
-Assuming your data is in a different directory eg ../my-accounts.  Assuming ixbrl-parse is in ../ixbrl-parse
+Assuming your data is in a different directory eg ../my-accounts.  
+
+Assuming ixbrl-parse is in ../ixbrl-parse
+
 ```
 cd ct600
 export PYTHONPATH=../ixbrl-parse//:$PYTHONPATH
