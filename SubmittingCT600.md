@@ -56,6 +56,9 @@ https://pypi.org/project/aiohttp/
 ```
 pip install aiohttp
 ```
+## Assumptions
+You are running in a python Virtual Environment (venv)
+
 ## Versions used
 * ixbrl-parse 0.10.1
 * ct600 1.4.2
