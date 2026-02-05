@@ -14,6 +14,8 @@ ModuleNotFoundError: No module named 'ixbrl_parse'
 ```
 Need to install [ixbrl-parse](https://github.com/cybermaggedon/ixbrl-parse)
 
+```git clone git@github.com:cybermaggedon/ixbrl-parse.git ixbrl-parse```
+
 ## Versions used
 * ixbrl-parse 0.10.1
 * ct600 1.4.2
