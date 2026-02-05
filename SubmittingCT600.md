@@ -5,5 +5,8 @@ Assuming under a directory _accounts-ixbrl_ or something similar where ixbrl-rep
 git clone git@github.com:cybermaggedon/ct600.git ct600
 ```
 
+## Dependencies
+* [ixbrl-parse](https://github.com/cybermaggedon/ixbrl-parse)
+
 ## Error message
 ``` ModuleNotFoundError: No module named 'ixbrl_parse' ```
