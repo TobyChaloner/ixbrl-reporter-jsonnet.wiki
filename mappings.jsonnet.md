@@ -2,7 +2,7 @@ There are two elements:
 ## line_inputs
  maps lines to Gnucash accounts
 Mapping Gnucash "Revenue/Sales" to a tag called main-income.\
-This does not automatically include it on the **Detailed Profit-and-Loss** page
+
 ```
 	"main-income": [
 	    "Revenue:Sales"
