@@ -50,16 +50,12 @@ made-up-date is best set to the date the accounts were signed to - the end of th
 **TBA**
 
 # Errors
-```
 * Exception: Authorisation Failure
 
-Check your configuration to ensure the company number, and authentication code are correct.
-```
+Check your configuration to ensure the company number, and authentication code are correct.\
 The above is pretty self explanatory, though on a positive note: it did mean the python ran, and a connection was attempted.
 
-```
 * Exception: Invalid testmode selected. You must use a test efiling presenter account and set the test mode.
-```
 The above does indicate that authorisation succeeded.
 
 Set
