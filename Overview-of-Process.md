@@ -10,6 +10,10 @@ This process will result in the
 * Submit to Companies House 
 * Submit Corporation Tax CT600 
 
+# Prepare accounts in _GnuCash_ book-keeping / accounting software tool
+For the purposes of this toolkit, you need to have figures for the end of year submission within the years of interest (this and last).
+Whether you prepare the accounts in a different package/paper etc and just transpose the year end or do the whole thing in gnucash is up to your preference.  It can be easier to transpose.
+This tool will only look at a sub-set of the accounts, which you configure the tool to look at.  This tool can accumulate (add) up a set of accounts, so the hierarchy of accounts within gnucash is more for your convenience than this tool.
 
 # Prepare and produce accounts (Companies House) xhtml file
 
