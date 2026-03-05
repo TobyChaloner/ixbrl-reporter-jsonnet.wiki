@@ -22,13 +22,12 @@ Normally gnucash saves file in an XML format.  There is an option to SaveAs _sql
 # Prepare and produce corporation-tax (ct) xhtml file
 
 # Submit to Companies House
+* [Submit to Companies house](SubmittingToCompaniesHouse)
 
 # Submit Corporation Tax CT600
-
-## Sub pages
-
-* [Submit to Companies house](SubmittingToCompaniesHouse)
 * [Submitting CT600](SubmittingCT600)
+
+
 
 ## Downloads
 * GnuCash accounting / bookkeeping tool [GnuCash download page](https://www.gnucash.org/download.phtml)
