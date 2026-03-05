@@ -22,13 +22,14 @@ TBA
 ## Assumptions
 
 ~/dev/accounts-ixbrl/my-accounts
-> contains gnucash file, Makefile
+> contains\
+> gnucash file, Makefile
 
 ~/dev/accounts-ixbrl/my-accounts/my_accounts 
-> contains 
-> > accts-ch.jsonnet  comps-ct.jsonnet    mapping-ct.jsonnet   signature.jsonnet\
-> > accts-ct.jsonnet  logo.jsonnet        metadata-ch.jsonnet\
-> > comps-ch.jsonnet  mapping-ch.jsonnet  metadata-ct.jsonnet
+> contains\
+> accts-ch.jsonnet  comps-ct.jsonnet    mapping-ct.jsonnet   signature.jsonnet\
+> accts-ct.jsonnet  logo.jsonnet        metadata-ch.jsonnet\
+> comps-ch.jsonnet  mapping-ch.jsonnet  metadata-ct.jsonnet
 
 
 
