@@ -3,6 +3,12 @@ _This section allows you to gain confidence that your installation is working an
 
 ## Ubuntu
 * [Install ixbrl-reporter and jsonnet extension  Ubuntu](InstallIxbrlReporterUbuntu)
+
+Become familiar with building an example outside the GitHub controlled software
+* **link to** [ch‐eg‐built‐outside‐GitHub‐Ubuntu24.04](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet/wiki/chExampleBuildOutsideGitHubUbuntu) - **TBA**
+
+[local link](chExampleBuildOutsideGitHubUbuntu)
+
 ## Mac
 TBA
 ## Windows
