@@ -12,11 +12,12 @@ An email will arrive with the above
 
 Assuming you have your accounts.xhtml in a directory called my_accounts/
 
-copy config.json from companies-house-filing/   I called it ch-filing-config.json.  NB we will use an argument to identify it to the tool.
-
-Edit it
+copy config.json from companies-house-filing/   I called it ch-filing-config.json.  Later it will be identified to the tool via an argument.
 
 ## Initial test - get company info
+_This is harmless, and tests your credentials and access_
+
+editing ch-filing-config.json ...
 
 For get-company-data, **made-up-date** has to be set to today's date.
 
@@ -33,9 +34,9 @@ Check the following are set
 
 
 "presenter-id" is ?
-"Your Companies House personal code" - is used where?
+"Your Companies House personal code" - **is used where**?
 
-Tip: _state.json_ is important as its contains a counter.  It should be stored safely with your config and preserved as it gets updated
+**Tip:** The file _state.json_ is important as its contains a counter.  It should be stored safely with your config and preserved as the counter gets updated.
 
 ```
 source .venv/bin/activate
@@ -48,7 +49,7 @@ made-up-date is best set to the date the accounts were signed to - the end of th
 
 **TBA**
 
-### Errors
+# Errors
 ```
 * Exception: Authorisation Failure
 
@@ -73,8 +74,8 @@ Set the made-up-date to today
 ```
 
 
-## Tactics
-* Avoid editing the download from github of the submission code (by having config.json in a different location).
+# Tactics
+* Avoid editing the download from github of the submission code (by having config.json in a different location). **what**
 
 
 
