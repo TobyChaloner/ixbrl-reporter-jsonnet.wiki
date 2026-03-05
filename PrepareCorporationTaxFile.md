@@ -3,7 +3,7 @@ _This section allows you to gain confidence that your installation is working an
 
 ## Ubuntu
 * [Install ixbrl-reporter and jsonnet extension  Ubuntu](InstallIxbrlReporterUbuntu)
-**link to ** [ct‐eg‐built‐outside‐GitHub‐Ubuntu24.04](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet/wiki/ct%E2%80%90eg%E2%80%90built%E2%80%90outside%E2%80%90GitHub%E2%80%90Ubuntu24.04) - **TBA**
+* **link to** [ct‐eg‐built‐outside‐GitHub‐Ubuntu24.04](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet/wiki/ct%E2%80%90eg%E2%80%90built%E2%80%90outside%E2%80%90GitHub%E2%80%90Ubuntu24.04) - **TBA**
 ## Mac
 TBA
 ## Windows
