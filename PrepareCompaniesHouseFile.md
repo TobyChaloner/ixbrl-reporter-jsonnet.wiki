@@ -25,6 +25,13 @@ Assuming you have a makefile called Makefile and a rule
 ```
 make -f Makefile  JSONNET_DATA=../ixbrl-reporter-jsonnet  accts-ch.xhtml
 ```
+## Viewing Output
+* to view them in firefox
+```
+firefox accts-ch.xhtml
+```
+
+
 ## Assumptions
 
 ~/dev/accounts-ixbrl/my-accounts
