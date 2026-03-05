@@ -12,8 +12,8 @@ This process will result in the
 
 # Prepare accounts in _GnuCash_ book-keeping / accounting software tool
 For the purposes of this toolkit, you need to have figures for the end of year submission within the years of interest (this and last).
-Whether you prepare the accounts in a different package/paper etc and just transpose the year end or do the whole thing in gnucash is up to your preference.  It can be easier to transpose.
-This tool will only look at a sub-set of the accounts, which you configure the tool to look at.  This tool can accumulate (add) up a set of accounts, so the hierarchy of accounts within gnucash is more for your convenience than this tool.
+Whether you prepare the accounts in a different package/paper etc and just transpose the year end or do the whole thing in gnucash is up to your preference.  
+This tool will only look at a sub-set of the accounts, which you configure the tool to look at.  It will ignore the others.  This tool can accumulate (add) up a set of accounts, so the hierarchy of accounts within gnucash is more for your convenience than this tool.
 
 Normally gnucash saves file in an XML format.  There is an option to SaveAs _sqlite3_ format.  The format for this tool will need to be sqlite3.  Preparing the accounts in the XML format is harmless, so long as the final file to be read by this toolkit is in the sqlite3 format.
 
