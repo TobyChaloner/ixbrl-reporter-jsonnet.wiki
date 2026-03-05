@@ -46,10 +46,10 @@ Note spec.json is used to map CT600 entries to xy coords in the pdf.
 The Y values are from the bottom of the page.  
 If they are annoyingly out, tweak them manually using spec.json.  Subtracting 1 or 2 is often enough.
 
-## Error message
+# Error message
 
 
-### ModuleNotFoundError: No module named 'ixbrl_parse' 
+## ModuleNotFoundError: No module named 'ixbrl_parse' 
 Need to install [ixbrl-parse](https://github.com/cybermaggedon/ixbrl-parse)
 
 ```
@@ -66,25 +66,25 @@ Windows
     set PYTHONPATH=C:\path\to\dirWithScripts\;%PYTHONPATH%
 ```
 
-### ModuleNotFoundError: No module named 'number_parser'
+## ModuleNotFoundError: No module named 'number_parser'
 * [install number-parser](https://pypi.org/project/number-parser/)
 ```
 pip install number-parser
 ```
-### ModuleNotFoundError: No module named 'rdflib'
+## ModuleNotFoundError: No module named 'rdflib'
 https://pypi.org/project/rdflib/
 ```
 pip install rdflib
 ```
-### ModuleNotFoundError: No module named 'aiohttp'
+## ModuleNotFoundError: No module named 'aiohttp'
 https://pypi.org/project/aiohttp/
 ```
 pip install aiohttp
 ```
-## Assumptions
+# Assumptions
 You are running in a python Virtual Environment (venv)
 
-## Versions used
+# Versions used
 * ixbrl-parse 0.10.1
 * ct600 1.4.3
 
