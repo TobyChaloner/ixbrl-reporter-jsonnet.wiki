@@ -17,5 +17,21 @@ TBA
 # Process
 * _This section assumes you have the infrastructure, and is for building your own_
 * _This assumes your workings are in folder external to the downloaded github ixbrl-reporter-jsonnet_
+* _assumes your workings are in a folder my-accounts.  It assumes both companies house files and accounts files are within this one directory structure_
+
+## Assumptions
+
+~/dev/accounts-ixbrl/my-accounts
+> contains gnucash file, Makefile
+
+~/dev/accounts-ixbrl/my-accounts/my_accounts 
+> contains 
+> > accts-ch.jsonnet  comps-ct.jsonnet    mapping-ct.jsonnet   signature.jsonnet\
+> > accts-ct.jsonnet  logo.jsonnet        metadata-ch.jsonnet\
+> > comps-ch.jsonnet  mapping-ch.jsonnet  metadata-ct.jsonnet
+
+
+
+
 
 
