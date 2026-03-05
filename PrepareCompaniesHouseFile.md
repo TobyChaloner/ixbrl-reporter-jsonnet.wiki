@@ -6,5 +6,7 @@ _This section allows you to gain confidence that your installation is working an
 
 
 # Process
-_This section assumes you have the infrastructure, and is for building your own_
+* _This section assumes you have the infrastructure, and is for building your own_
+* _This assumes your workings are in folder external to the downloaded github ixbrl-reporter-jsonnet_
+
 
