@@ -2,7 +2,7 @@
 # Authentication - obtaining 
 
 [Link to how to apply for presenter ID and authentication value](https://www.gov.uk/guidance/apply-to-file-with-companies-house-using-software)
-* Follow the wizard, My need did not require a credit account
+* Follow the wizard, this toolkit does not require a credit account
   * presenter ID
   * presenter code
 
