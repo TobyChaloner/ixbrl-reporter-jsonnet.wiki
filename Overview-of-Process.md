@@ -18,8 +18,10 @@ This tool will only look at a sub-set of the accounts, which you configure the t
 Normally gnucash saves file in an XML format.  There is an option to SaveAs _sqlite3_ format.  The format for this tool will need to be sqlite3.  Preparing the accounts in the XML format is harmless, so long as the final file to be read by this toolkit is in the sqlite3 format.
 
 # Prepare and produce accounts (Companies House) xhtml file
+* [Prepare and produce accounts (Companies House) xhtml file](PrepareCompaniesHouseFile)
 
 # Prepare and produce corporation-tax (ct) xhtml file
+* [Prepare and produce accounts (Corporation Tax) xhtml file](PrepareCorporationTaxFile)
 
 # Submit to Companies House
 * [Submit to Companies house](SubmittingToCompaniesHouse)
