@@ -11,6 +11,14 @@ This process will result in the
 * Submit Corporation Tax CT600 
 
 
+# Prepare and produce accounts (Companies House) xhtml file
+
+# Prepare and produce corporation-tax (ct) xhtml file
+
+# Submit to Companies House
+
+# Submit Corporation Tax CT600
+
 ## Sub pages
 
 * [Submit to Companies house](SubmittingToCompaniesHouse)
