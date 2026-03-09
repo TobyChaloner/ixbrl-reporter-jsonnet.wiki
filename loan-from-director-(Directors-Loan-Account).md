@@ -2,7 +2,21 @@
 
 looking at FRS102 for 2026 onwards, it looks like a note is required and the amount tagged in both Companies House and Corporation Tax return.
 
+## accts-ch.jsonnet
+_adding the ixbrl tag_ (the tag was identified through using the tool **arelle**, having loaded at the default xhtml file output.)
+```
+    // Configure accounts from the report structure at the start of this
+    // file
+    accounts:: $.library.from_element_def(elts, self)
+...
+	// Add custom iXBRL tags
+        .include_tags({
+	    "loans-from-directors": "uk-core:LoansFromDirectors",
+	}),
+```
+
 ## comps-ch.jsonnet
+_Declaring the computation_
 ```
 function(accts)
  [
@@ -14,6 +28,7 @@ function(accts)
 ```
 
 ## mapping-ch.jsonnet
+_declaring where the value comes from in gnucash_ and accumulation(s)
 ```
     line_inputs +: {
 ...
@@ -35,7 +50,7 @@ function(accts)
 
 
 ## localnotes.jsonnet
-There is an hint that a note needs to explain whether the loan from the director is interest free or otherwise.
+_There is an hint on the internet that a note needs to explain whether the loan from the director is interest free or otherwise._
 ```
 			    // Add the employee counts note
                             "element": $.employeecountsnote(c)
