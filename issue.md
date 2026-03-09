@@ -1,3 +1,7 @@
+# Issues
+
+## RUNTIME ERROR: Dependency error A
+
 I am seeing
 ```
 RUNTIME ERROR: Dependency error A
@@ -27,3 +31,13 @@ RUNTIME ERROR: Dependency error A
 ```
 I have not added any code anywhere else.
 
+## RUNTIME ERROR: field does not exist: line
+	my_accounts/comps-ch.jsonnet:8:5-15	thunk <v>\
+ the following was wrong
+```
+    accts.line("loans-from-directors", "Loans from directors").at_end(),
+```
+should have had in comps
+```
+    accts.library.line("loans-from-directors", "Loans from directors").at_end(),
+```
