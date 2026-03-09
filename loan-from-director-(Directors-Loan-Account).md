@@ -1,6 +1,7 @@
 # Treatment of a loan from a director
 
-looking at FRS102 for 2026 onwards, it looks like a note is required and the amount tagged in both Companies House and Corporation Tax return.
+* a loan from a director is being reported, that is intended to be settled within 9 months.  
+* looking at FRS102 for 2026 onwards, it looks like a note is required and the amount tagged in both Companies House and Corporation Tax return.
 
 ## accts-ch.jsonnet
 _adding the ixbrl tag_ (the tag was identified through using the tool **arelle**, having loaded at the default xhtml file output.)
