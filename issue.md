@@ -32,7 +32,9 @@ RUNTIME ERROR: Dependency error A
 I have not added any code anywhere else.
 
 ## RUNTIME ERROR: field does not exist: line
-	my_accounts/comps-ch.jsonnet:8:5-15	thunk <v>\
+my_accounts/comps-ch.jsonnet:**8**:5-15	thunk <v>\
+The **8** above gives the line with the issue
+
  the following was wrong
 ```
     accts.line("loans-from-directors", "Loans from directors").at_end(),
