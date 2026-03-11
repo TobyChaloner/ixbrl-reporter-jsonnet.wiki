@@ -4,7 +4,7 @@
 
 ## Issue where Net Pay needs recording as a liability that needs to be distributed.
 
-Net Pay could go into LoanFromDirector account for distribution (it has already suffered tax).\
+Net Pay could go into LoanFromDirector account for distribution (it has already suffered tax).
 > _On Accounting Web there are multiple opinions on how to distribute this._
 
 ### Solution 1
