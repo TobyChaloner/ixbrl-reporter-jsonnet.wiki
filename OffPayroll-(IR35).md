@@ -43,7 +43,8 @@ Key:
 
 NB The employer NI is not in calculation.  It was handled by client (in my case).  And is not included in the Gross figure.
 
-tax-nic-deductions-off-payroll-working = (Net Pay + PAYE + NI)
+tax-nic-deductions-off-payroll-working = (Net Pay + PAYE + NI)\
+_cannot recall where I saw that this included NetPay, the name is ambiguous._
 
 net-turnover-off-payroll-working = gross-turnover-off-payroll-working - tax-nic-deductions-off-payroll-working
 
