@@ -33,7 +33,7 @@ Undistributed funds appear as a credit on LoanFromDirector(-) and debit(+) from 
 
 Gnucash could do calc, but then the gross and deductions either sit in Revenue tree or in Expenses tree.
 This is not pretty.  Gross should be under Revenue (Income) tree and deductions under Expenses.
-This restricts the calculation of the net to be done in the ixbrl-reported toolkit.
+This restricts the calculation of the net to be done in the ixbrl-reporter toolkit.
 
 
 ## Design
