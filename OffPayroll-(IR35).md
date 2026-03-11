@@ -62,10 +62,9 @@ net-turnover-off-payroll-working = gross-turnover-off-payroll-working - tax-nic-
 Note I have seen Assets:Loan From Director and Liabilities:Loan From Director. The generic term Loan From Director can be ambiguous. In 2026 a tag LoanFromDirector was apparent, which is used here.  HMRC seems to be bringing in a 33.3% tax on long loans to directors, possibly even short term ones, not really sure and not really interesting to this analysis.
 
 
-## Tags
 
-# xrbl tags
-## Off-Payroll (IR35) line items
+## ixrbl tags
+### Off-Payroll (IR35) line items
 
 The following tags for Gross, net and deductions can be seen:
 1. taxonomy/ct-dpl.jsonnet:        "gross-turnover-off-payroll-working": "ct-comp:GrossTurnoverOffPayrollWorking",
