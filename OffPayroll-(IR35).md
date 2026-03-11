@@ -31,6 +31,7 @@ Bookkeeping illustration
 |||||+6k|-6k|Settled NetPay dept|
 
 _Note the numbers above are simplified for the purpose of the analysis_\
+_Note the tax-nic-deductions-off-payroll-working is not in Gnucash, but calculated within ixbrl_\
 Key: 
 * R: Revenue (Income), E: Expense, L: Liability, A: Asset
 * Gross: gross-turnover-off-payroll-working
@@ -42,8 +43,8 @@ Key:
 
 NB The employer NI is not in calculation.  It was handled by client (in my case).  And is not included in the Gross figure.
 
-
-
+tax-nic-deductions-off-payroll-working is\
+gross-turnover-off-payroll-working - (Net Pay + PAYE + NI)
 
 
 
