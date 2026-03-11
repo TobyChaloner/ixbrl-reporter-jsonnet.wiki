@@ -15,8 +15,6 @@ Companies House
 
 ## Issue where Net Pay, not yet distributed over year end, needs recording as a liability that needs to be distributed.
 
-Net Pay could go into LoanFromDirector account for distribution (it has already suffered tax).
-> _On Accounting Web there are multiple opinions on how to distribute this._
 
 ### Solution 1
 
@@ -25,6 +23,20 @@ Simplest solution is to empty bank account of NetPay prior to year end.
 ### Solution 2
 
 Assuming not all is distributed over the year end.
+
+Net Pay could go into LoanFromDirector account for distribution (it has already suffered tax).
+> _On Accounting Web there are multiple opinions on how to distribute this (including non-tax able dividends and Directors Loan Account etc)._
+
+Undistributed funds appear as a credit on LoanFromDirector(-) and debit(+) from Bank Account.
+
+### Issue where does net = gross - deductions, get calculated
+
+Gnucash could do calc, but then the gross and deductions either sit in Revenue tree or in Expenses tree.
+This is not pretty.  Gross should be under Revenue (Income) tree and deductions under Expenses.
+This restricts the calculation of the net to be done in the ixbrl-reported toolkit.
+
+
+## Design
 
 * Constraints:
   * CT600 needs tagged LoanFromDirector (from 2026/2027)
