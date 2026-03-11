@@ -14,12 +14,21 @@ Simplest solution is to empty bank account of NetPay prior to year end.
 ### Solution 2
 
 Assuming not all is distributed over the year end.
-* CT600 needs tagged LoanFromDirector
+
+* Constraints:
+  * CT600 needs tagged LoanFromDirector (from 2026/2027)
+  * CT600 needs tagged 
+    * gross-turnover-off-payroll-working
+    * net-turnover-off-payroll-working
+    * tax-nic-deductions-off-payroll-working
+
+Bookkeeping illustration
 
 |R:Gross|E:NetPay|E:PAYE|E:NI|L:LFD|A:Bank|Notes|
 |---|---|---|---|---|---|:---|
 |+10k|-6k|-3k|-1k|||Notified of invoice |
 |||||-6k|+6k|Received NetPay|
+|||||+6k|-6k|Settled NetPay dept|
 
 _Note the numbers above are simplified for the purpose of the analysis_\
 Key: 
