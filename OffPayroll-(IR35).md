@@ -13,7 +13,7 @@ Companies House
 
 ## Analysis
 
-## Issue where Net Pay needs recording as a liability that needs to be distributed.
+## Issue where Net Pay, not yet distributed over year end, needs recording as a liability that needs to be distributed.
 
 Net Pay could go into LoanFromDirector account for distribution (it has already suffered tax).
 > _On Accounting Web there are multiple opinions on how to distribute this._
