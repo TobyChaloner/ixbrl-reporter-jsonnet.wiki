@@ -41,8 +41,11 @@ Bookkeeping illustration
 |||||-6k|+6k|Received NetPay|
 |||||+6k|-6k|Settled NetPay dept|
 
-_Note the numbers above are simplified for the purpose of the analysis_\
-_Note the tax-nic-deductions-off-payroll-working is not in Gnucash, but calculated within ixbrl_\
+Note
+1. the numbers above are simplified for the purpose of the analysis
+1. the tax-nic-deductions-off-payroll-working is not in Gnucash, but calculated within ixbrl
+1. The above includes the figures for the P&L; for completeness.
+
 Key: 
 * R: Revenue (Income), E: Expense, L: Liability, A: Asset
 * Gross: gross-turnover-off-payroll-working
