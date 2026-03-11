@@ -6,6 +6,7 @@ CT600
 * Report in CT600 the tags required for Corp Tax
 * There is no Corp Tax on Income subject to IR35 Off Payroll rules as it has suffered tax.
 * Report any undistributed funds as a Liability: LoanFromDirector (incoming rules), possibly need to have a balanced Balance sheet.
+* OffPayrollWorkingApplicable needs to be set to true.
 
 Companies House
 * Report the balance sheet undistributed funds (liability) 
@@ -81,10 +82,11 @@ Note I have seen Assets:Loan From Director and Liabilities:Loan From Director. T
 ## ixrbl tags
 ### Off-Payroll (IR35) line items
 
-The following tags for Gross, net and deductions can be seen:
+The following tags for Gross, net and deductions etc can be seen:
 1. taxonomy/ct-dpl.jsonnet:        "gross-turnover-off-payroll-working": "ct-comp:GrossTurnoverOffPayrollWorking",
 1. taxonomy/ct-dpl.jsonnet:        "net-turnover-off-payroll-working": "ct-comp:NetTurnoverOffPayrollWorking",
 1. taxonomy/ct-dpl.jsonnet:        "tax-nic-deductions-off-payroll-working": "ct-comp:TaxNICDeductionsOffPayrollWorking",
+1. taxonomy/ct-dpl.jsonnet: "off-payroll-working-applicable": "ct-comp:OffPayrollWorkingApplicable"
 
 A previous years CT600 generated using the HMRC tool used the maths: net = (Gross - Deductions).  
 Where _deductions_ included Net Pay + PAYE + Employee NIC.
