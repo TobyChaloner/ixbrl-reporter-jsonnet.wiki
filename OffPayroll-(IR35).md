@@ -1,12 +1,17 @@
 # Off Payroll Notes
 
-## Strategy
+## Analysis
 
-Need to provide
+## Issue where Net Pay needs recording as a liability that needs to be distributed.
 
-Net Pay could go into LoanFromDirector account for distribution (it has already suffered tax).   _On Accounting Web there are multiple opinion on how to distribute this._
+Net Pay could go into LoanFromDirector account for distribution (it has already suffered tax).\
+> _On Accounting Web there are multiple opinions on how to distribute this._
+
+### Solution 1
 
 Simplest solution is to empty bank account of NetPay prior to year end.
+
+### Solution 2
 
 Assuming not all is distributed over the year end.
 * CT600 needs tagged LoanFromDirector
@@ -16,6 +21,7 @@ Assuming not all is distributed over the year end.
 |+10k|-6k|-3k|-1k|||Notified of invoice |
 |||||-6k|+6k|Received NetPay|
 
+_Note the numbers above are simplified for the purpose of the analysis_\
 Key: 
 * R: Revenue (Income), E: Expense, L: Liability, A: Asset
 * Gross: gross-turnover-off-payroll-working
@@ -23,6 +29,7 @@ Key:
 * PAYE: Off Payroll Working PAY (PAYE deducted by client)
 * NI: Off Payroll Working employee NI (NI deducted by client)
 * LFD: Loan From Director
+
 
 NB The employer NI is not in calculation.  It was handled by client (in my case).  And is not included in the Gross figure.
 
