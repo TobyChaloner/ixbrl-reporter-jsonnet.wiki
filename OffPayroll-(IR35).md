@@ -1,5 +1,16 @@
 # Off Payroll Notes
 
+## Objective
+
+CT600
+* Report in CT600 the tags required for Corp Tax
+* There is no Corp Tax on Income subject to IR35 Off Payroll rules as it has suffered tax.
+* Report any undistributed funds as a Liability: LoanFromDirector (incoming rules), possibly need to have a balanced Balance sheet.
+
+Companies House
+* Report the balance sheet undistributed funds (liability) 
+* Report Cash in bank that has not been distributed.
+
 ## Analysis
 
 ## Issue where Net Pay needs recording as a liability that needs to be distributed.
