@@ -13,7 +13,7 @@ Assuming not all is distributed over the year end.
 
 |R:Gross|E:NetPay|E:PAYE|E:NI|L:LFD|A:Bank|Notes|
 |---|---|---|---|---|---|:---|
-|+10k|-6k|-1k|-3k|||Notified of invoice |
+|+10k|-6k|-3k|-1k|||Notified of invoice |
 |||||-6k|+6k|Received NetPay|
 
 Key: 
