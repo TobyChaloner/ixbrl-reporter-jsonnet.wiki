@@ -10,9 +10,11 @@ An email will arrive with the above
 
 # Process
 
-Assuming you have your accounts.xhtml in a directory called my_accounts/
+Assuming you have your accounts.xhtml in a directory called my_accounts/ and companies_house_filing/ is a fellow child directory.
 
-copy config.json from companies-house-filing/   I called it ch-filing-config.json.  Later it will be identified to the tool via an argument.
+cd into directory companies_house_filing.
+
+copy config.json from companies-house-filing/   to ../my_accounts/ch-filing-config.json.  Later it will be identified to the tool via an argument.
 
 ## Initial test - get company info
 _This is harmless, and tests your credentials and access_
