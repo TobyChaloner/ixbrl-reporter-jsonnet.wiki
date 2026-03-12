@@ -71,6 +71,8 @@ Set the made-up-date to today
     "made-up-date": "2026-02-04",
 ```
 
+## Exception: no such child: {http://www.govtalk.gov.uk/CM/envelope}Thoroughfare
+
 
 # Tactics
 * Avoid editing the download from github of the submission code (by having config.json in a different location). **what**
