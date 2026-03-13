@@ -81,6 +81,14 @@ https://pypi.org/project/aiohttp/
 ```
 pip install aiohttp
 ```
+## upload error
+```
+        <MessageDetails>
+            <Class>UndefinedClass</Class>
+            <Qualifier>error</Qualifier>
+```
+
+
 # Assumptions
 You are running in a python Virtual Environment (venv)
 
