@@ -46,7 +46,7 @@ Note spec.json is used to map CT600 entries to xy coords in the pdf.
 The Y values are from the bottom of the page.  
 If they are annoyingly out, tweak them manually using spec.json.  Subtracting 1 or 2 is often enough.
 
-# Error message
+# Build Error messages
 
 
 ## ModuleNotFoundError: No module named 'ixbrl_parse' 
@@ -81,14 +81,15 @@ https://pypi.org/project/aiohttp/
 ```
 pip install aiohttp
 ```
-## upload error
-```
-<Text>Parsing Error : Element '{http://www.govtalk.gov.uk/CM/envelope}GatewayTest' has a value which does not match the fixed value defined in the DTD/Schema.</Text>
-```
+# upload response error messages
+## <Text>Parsing Error : Element ' ... GatewayTest' has a value which does not match the fixed value defined in the DTD/Schema.</Text>
 The test message url is pointing to live submission server.  Change in config file from\
 "url": "https://transaction-engine.tax.service.gov.uk/submission",\
 to\
 "url": "https://test-transaction-engine.tax.service.gov.uk/submission",\
+
+## <Text>Authentication Failure. The supplied user credentials failed validation for the requested service.</Text>
+
 
 # Resources
 Google [Corporation Tax online service validation rules](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://assets.publishing.service.gov.uk/media/6627a971838212a903a7e617/CT-online-valid-rules-v1.17a.odt&ved=2ahUKEwjY8-GK_pyTAxUPUEEAHTBbM5gQFnoECA0QAQ&usg=AOvVaw13ucGwwAZnAqzwq3tYJ5CU)
