@@ -52,6 +52,9 @@ made-up-date is best set to the date the accounts were signed to - the end of th
 **TBA**
 
 # Errors
+## python: not found
+If you are using a python venv (virtual environment) - have you started it?
+``` source .venv/bin/activate ```
 ## Exception: Authorisation Failure
 
 Check your configuration to ensure the company number, and authentication code are correct.\
