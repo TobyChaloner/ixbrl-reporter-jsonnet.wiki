@@ -87,6 +87,9 @@ pip install aiohttp
             <Class>UndefinedClass</Class>
             <Qualifier>error</Qualifier>
 ```
+```
+               <Text>Parsing Error : Element '{http://www.govtalk.gov.uk/CM/envelope}GatewayTest' has a value which does not match the fixed value defined in the DTD/Schema.</Text>
+```
 
 
 # Assumptions
