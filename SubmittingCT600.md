@@ -83,13 +83,12 @@ pip install aiohttp
 ```
 ## upload error
 ```
-        <MessageDetails>
-            <Class>UndefinedClass</Class>
-            <Qualifier>error</Qualifier>
+<Text>Parsing Error : Element '{http://www.govtalk.gov.uk/CM/envelope}GatewayTest' has a value which does not match the fixed value defined in the DTD/Schema.</Text>
 ```
-```
-               <Text>Parsing Error : Element '{http://www.govtalk.gov.uk/CM/envelope}GatewayTest' has a value which does not match the fixed value defined in the DTD/Schema.</Text>
-```
+The test message url is pointing to live submission server.  Change in config file from\
+"url": "https://transaction-engine.tax.service.gov.uk/submission",\
+to\
+"url": "https://test-transaction-engine.tax.service.gov.uk/submission",\
 
 # Resources
 Google [Corporation Tax online service validation rules](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://assets.publishing.service.gov.uk/media/6627a971838212a903a7e617/CT-online-valid-rules-v1.17a.odt&ved=2ahUKEwjY8-GK_pyTAxUPUEEAHTBbM5gQFnoECA0QAQ&usg=AOvVaw13ucGwwAZnAqzwq3tYJ5CU)
