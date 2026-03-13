@@ -75,7 +75,7 @@ Set the made-up-date to today
 ```
 
 ## Exception: no such child: {http://www.govtalk.gov.uk/CM/envelope}Thoroughfare
-
+Given that this is a return field, the comms has been proven, so submission attempt can proceed.
 
 # Tactics
 * Avoid editing the download from github of the submission code (by having config.json in a different location). **what**
