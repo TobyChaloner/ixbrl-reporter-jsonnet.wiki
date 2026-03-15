@@ -101,7 +101,9 @@ make ct-trial|grep '<' > /tmp/response.xml && xmllint --format  /tmp/response.xm
 
 
 ## cvc-minExclusive-valid: Value '0.00' is not facet-valid with respect to minExclusive '0.0' for type 'null'.
-in your form-values.yaml, have you any 0.0 entries - change to 0.00.
+in your form-values.yaml, the referenced 0.0 entries need changing to a blank value (delete the 0.0 or 0.00).
+
+Tip: Use ct600-fill tool to see hierarchy - Chapter and section.
 
 # Resources
 Google [Corporation Tax online service validation rules](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://assets.publishing.service.gov.uk/media/6627a971838212a903a7e617/CT-online-valid-rules-v1.17a.odt&ved=2ahUKEwjY8-GK_pyTAxUPUEEAHTBbM5gQFnoECA0QAQ&usg=AOvVaw13ucGwwAZnAqzwq3tYJ5CU)
