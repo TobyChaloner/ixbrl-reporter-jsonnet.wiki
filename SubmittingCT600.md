@@ -90,6 +90,18 @@ to\
 
 ## <Text>Authentication Failure. The supplied user credentials failed validation for the requested service.</Text>
 
+# XML errors
+Cut and paste the XML into response.xml
+```xmllint --format response.xml```
+
+Or do something like (unix)
+```
+make ct-trial|grep '<' > /tmp/response.xml && xmllint --format  /tmp/response.xml
+```
+
+
+## cvc-minExclusive-valid: Value '0.00' is not facet-valid with respect to minExclusive '0.0' for type 'null'.
+in your form-values.yaml, have you any 0.0 entries - change to 0.00.
 
 # Resources
 Google [Corporation Tax online service validation rules](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://assets.publishing.service.gov.uk/media/6627a971838212a903a7e617/CT-online-valid-rules-v1.17a.odt&ved=2ahUKEwjY8-GK_pyTAxUPUEEAHTBbM5gQFnoECA0QAQ&usg=AOvVaw13ucGwwAZnAqzwq3tYJ5CU)
