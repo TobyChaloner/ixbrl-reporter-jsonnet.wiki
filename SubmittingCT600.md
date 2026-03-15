@@ -96,7 +96,7 @@ Cut and paste the XML into response.xml
 
 Or do something like (unix)
 ```
-make ct-trial|grep '<' > /tmp/response.xml && xmllint --format  /tmp/response.xml
+make ct-trial|grep '<' | xmllint --format  -
 ```
 
 
