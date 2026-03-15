@@ -22,3 +22,10 @@ eg
 	.segment("territory", "uk")
 	.down(),
 ```
+
+## The item ...  is not dimensionally valid ... does not allow dimension  ...  because it is closed
+eg
+```
+The item '{http://xbrl.frc.org.uk/dpl/2025-01-01}DescriptionActivity' is not dimensionally valid.
+The hypercube '{http://xbrl.frc.org.uk/dpl/2025-01-01}DetailedProfitLossHypercube' in role 'http://xbrl.frc.org.uk/dpl/roles/Hypercube-DetailedProfitLoss' does not allow dimension '{http://www.hmrc.gov.uk/schemas/ct/comp/2024-01-01}BusinessNameDimension' because it is closed.
+```
