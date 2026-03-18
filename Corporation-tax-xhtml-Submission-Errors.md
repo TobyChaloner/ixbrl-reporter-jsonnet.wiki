@@ -1,3 +1,7 @@
+# Processing Submission errors
+
+_See tips at bottom_
+
 ##  requires a duration but its context contains an instant.
 
 computation requires a duration eg
@@ -82,7 +86,6 @@ In mapping
 	"off-payroll-working-applicable": [
 	],
 ```
-```
 In accounts I tried unsuccessfully
 ```
 	.include_description_tags({
@@ -98,3 +101,18 @@ In comps I attempted - but nothing came of it.
 	.segment("territory", "uk")
 	,
 ```
+
+
+# Tips
+
+## viewers
+### Arelle shows things by
++ the ixbrl hierachy
++ what has been set
+
+### ixbrl-parse
+shows things by Dimension
+
+The HMRC responses often communicate in relation to dimensions, so the ixbrl-parse is especially useful here.
+
+
