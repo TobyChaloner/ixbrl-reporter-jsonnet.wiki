@@ -92,3 +92,27 @@ A previous years CT600 generated using the HMRC tool used the maths: net = (Gros
 Where _deductions_ included Net Pay + PAYE + Employee NIC.
 
 
+## Off Payroll Working Applicable
+This is achieved by creating a page and including it on it 
+```
+    element(c):: {
+	"kind": "page",
+	"elements": [
+	    {
+		"kind": "facttable",
+		"title": "Off Payroll Working",
+		"facts": [
+
+		    // Notes about the "context": changeing report-period to trade-period - changes the dimension set that apply
+		    // HMRC rejects 'is not dimensionally valid' when "report-period"
+		    // but accepts when "trade-period"
+		    {
+			"id": "off-payroll-working-applicable",
+			"description": "Off Payroll Working Applicable",
+			"field": "-",
+			"context": "trade-period",
+			"kind": "config-bool",
+			"key": "metadata.tax.fy1.off-payroll-working-applicable"
+		    },
+...
+```
