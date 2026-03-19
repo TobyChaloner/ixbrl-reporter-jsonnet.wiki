@@ -1,0 +1,57 @@
+# Dimensions
+
+looking in the json produced by processing the jsonnet.
+There are lost of _facts_ that refer to a context.\
+The context is one place where dimensions are declared.
+
+Examples of contexts include
+* "trade-period" - this has 4 segments inc post-loss-reform
+* "report-date" - just "business-type": "company" segment\
+              "instant": "metadata.accounting.date",
+* "report-period" -  "business-type": "company" segment\
+		"period": "metadata.accounting.periods.0", segment
+
+
+eg of reference
+```
+                        "facts": [
+                           {
+                              "context": "report-date",
+```
+
+Some examples of the definition of contexts
+```
+      "taxonomy": {
+         "contexts": [
+...
+           {
+               "from": "business",
+               "id": "report-date",
+               "instant": "metadata.accounting.date",
+               "segments": [
+                  {
+                     "business-type": "company"
+                  }
+               ]
+            },
+            {
+               "from": "business",
+               "id": "trade-period",
+               "period": "metadata.accounting.periods.0",
+               "segments": [
+                  {
+                     "business-name": "metadata.business.company-name"
+                  },
+                  {
+                     "business-type": "trade"
+                  },
+                  {
+                     "loss-reform": "post-loss-reform"
+                  },
+                  {
+                     "territory": "uk"
+                  }
+               ]
+            }
+         ],
+```
