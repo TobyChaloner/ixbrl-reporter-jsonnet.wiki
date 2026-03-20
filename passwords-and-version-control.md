@@ -22,7 +22,7 @@ local submission =
     "declaration-name": "Jo Smith",
     "declaration-status": "Director",
     "_username is the Government Gateway user ID which looks like a 12 character identity": "EC8...",
-    "password" : "ThisWillBeReplacedFromFile", // is the password associated with this login
+    "password": "ThisWillBeReplacedFromFile", // is the password associated with this login
     "username": "012345678911", // is the Government Gateway user ID which looks like a 12 character identity": "EC8...",
     "vendor-id": "1234",
     "software": "ct600",
