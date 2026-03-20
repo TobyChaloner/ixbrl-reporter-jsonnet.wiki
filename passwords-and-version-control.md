@@ -2,7 +2,7 @@
 _about version controlling your Corporation tax connection info without the password being captured_
 
 
-## The file your configure
+## The file you configure
 _this example connection file is the one for validating your Corporate Tax submission_\
 filename:ct-filing-config-TIL.jsonnet
 ```
