@@ -19,7 +19,7 @@ eg of reference
                               "context": "report-date",
 ```
 
-Some examples of the definition of contexts
+Some examples of the builtin definition of contexts (that can be referenced from else where)
 ```
       "taxonomy": {
          "contexts": [
