@@ -1,4 +1,4 @@
-# avoiding collecting passwords
+# avoiding storing passwords
 _about version controlling your Corporation tax connection info without the password being captured_
 
 
