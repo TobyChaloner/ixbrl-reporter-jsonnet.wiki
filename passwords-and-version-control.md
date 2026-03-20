@@ -22,17 +22,15 @@ local submission =
     "declaration-name": "Jo Smith",
     "declaration-status": "Director",
     "_username is the Government Gateway user ID which looks like a 12 character identity": "EC8...",
-    "_password is the password associated with this login": "",
-    "username": "012345678911",
-    "_comment1": "should be 0",
-    "gateway-test": "0",
+    "password" : "TBA", // is the password associated with this login
+    "username": "012345678911", // is the Government Gateway user ID which looks like a 12 character identity": "EC8...",
     "vendor-id": "1234",
     "software": "ct600",
     "software-version": "1.0.0",
     "_comment": "The following without -TIL becomes a live submission",
-    "class": "HMRC-CT-CT600-TIL",
-    "_url":"this is the transaction-engine, not test-transaction-engine",
-    "url": "https://transaction-engine.tax.service.gov.uk/submission",
+    "class": "HMRC-CT-CT600-TIL", // The following without -TIL becomes a live submission
+    "gateway-test": "0",  // should be 0, only 1 when url is test-transaction-engine.
+    "url": "https://transaction-engine.tax.service.gov.uk/submission", // this is the transaction-engine, not test-transaction-engine
     "title": "Mr",
     "first-name": "Joseph",
     "second-name": "Smith",
