@@ -1,8 +1,10 @@
 # Dimensions
 
-looking in the json produced by processing the jsonnet.
+looking in the json produced by processing the jsonnet.\
 There are lost of _facts_ that refer to a context.\
 The context is one place where dimensions are declared.
+
+_See tools for viewing these in the output_
 
 Examples of contexts include
 * "trade-period" - this has 4 segments inc post-loss-reform
@@ -55,3 +57,7 @@ Some examples of the builtin definition of contexts (that can be referenced from
             }
          ],
 ```
+
+# Tools
+
+cybermaggenen's tool ixbrl-parse is really good for viewing these in the accts-ct.xhtml output.  See **TBA**
