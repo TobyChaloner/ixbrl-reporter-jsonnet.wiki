@@ -46,3 +46,41 @@ Resources
 * [OPW how the worker accounts for and reports monies drawn from their intermediary](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10030)
 * [OPW prevention of double taxation](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10024)
 * [OPW public sector information](https://www.gov.uk/government/publications/off-payroll-working-in-the-public-sector-reform-of-the-intermediaries-legislation-technical-note/off-payroll-working-in-the-public-sector-reform-of-the-intermediaries-legislation-information-for-agents)
+
+
+
+## Objective
+
+CT600
+* Report in CT600 the tags required for Corp Tax
+* There is no Corp Tax on Income subject to IR35 Off Payroll rules as it has suffered tax.
+* Report any undistributed funds as a Liability: LoanFromDirector (incoming rules), possibly need to have a balanced Balance sheet.
+* OffPayrollWorkingApplicable needs to be set to true.
+
+Companies House
+* Report the balance sheet undistributed funds (liability) 
+* Report Cash in bank that has not been distributed.
+
+## Analysis
+
+## Issue where Net Pay, not yet distributed over year end, needs recording as a liability that needs to be distributed.
+
+
+### Solution 1
+
+Simplest solution is to empty bank account of NetPay prior to year end.
+
+### Solution 2
+
+Assuming not all is distributed over the year end.
+
+Net Pay could go into LoanFromDirector account for distribution (it has already suffered tax).
+> _On Accounting Web there are multiple opinions on how to distribute this (including non-tax able dividends and Directors Loan Account etc)._
+
+Undistributed funds appear as a credit on LoanFromDirector(-) and debit(+) from Bank Account.
+
+### Issue where does net = gross - deductions, get calculated
+
+Gnucash could do calc, but then the gross and deductions either sit in Revenue tree or in Expenses tree.
+This is not pretty.  Gross should be under Revenue (Income) tree and deductions under Expenses.
+This restricts the calculation of the net to be done in the ixbrl-reporter toolkit.
