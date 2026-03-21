@@ -93,8 +93,8 @@ Where _deductions_ included Net Pay + PAYE + Employee NIC.
 
 ## Changes to files
 
-## Off Payroll Working Applicable
-This is achieved by creating a page and including it on it 
+### off-payroll-working.jsonnet
+_New page_
 ```
 {
     element(c):: {
