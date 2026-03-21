@@ -1,7 +1,3 @@
-# TODO
-* gnucash csv accounts
-
-
 # Off Payroll Notes
 
 
@@ -263,5 +259,18 @@ local accts = {
         },
 ```
 
-# TODO
+## Gnucash accounts
+Comma separated variable CSV format - from a GnuCash account export
+```
+Type,Full Account Name,Account Name,Account Code,Description,Account Colour,Notes,Symbol,Namespace,Hidden,Tax Info,Placeholder
+INCOME,Revenue:Gross Turnover from inside OPW,Gross Turnover from inside OPW,,Fees Receivable,,,GBP,CURRENCY,F,F,F
+EXPENSE,Expenses:Deductions from Gross from inside OPW,Deductions from Gross from inside OPW,,,,,GBP,CURRENCY,F,F,F
+EXPENSE,Expenses:Deductions from Gross from inside OPW:Off Payroll Working Net Pay,Off Payroll Working Net Pay,,Net Pay Expense,,,GBP,CURRENCY,F,F,F
+EXPENSE,Expenses:Deductions from Gross from inside OPW:Off Payroll Working NI,Off Payroll Working NI,,NI Ee Expense,,,GBP,CURRENCY,F,F,F
+EXPENSE,Expenses:Deductions from Gross from inside OPW:Off Payroll Working PAYE,Off Payroll Working PAYE,,PAYE Expense,,,GBP,CURRENCY,F,F,F
+```
+
+
+
+# Future
 not sure how to have each year with its own off-payroll-working-applicable value, however since the value is only reported in the latest year, this line of thought is harmless.
