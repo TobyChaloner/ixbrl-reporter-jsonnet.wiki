@@ -1,3 +1,8 @@
+# TODO
+* gnucash csv accounts
+* header section
+
+
 # Off Payroll Notes
 
 ## Objective
@@ -158,7 +163,7 @@ _New page_
 ```
     accts.library.line(
 	"tax-nic-deductions-off-payroll-working",
-	"HERE Off Payroll Working Tax & NIC deductions"
+	"Off Payroll Working Tax & NIC deductions"
     )
 	.in_year()
 	//.segment("expense-type", "administrative-expenses"),
