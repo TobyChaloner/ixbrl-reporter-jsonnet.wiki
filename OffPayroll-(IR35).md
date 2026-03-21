@@ -196,7 +196,7 @@ _picking out the sign reversed extract_
 	}),
 
 ```
-### accts-ct.jsonnet
+### accts-ct.jsonnet (continued)
 ```
 local elts = {
 ...
