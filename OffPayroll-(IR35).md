@@ -116,3 +116,93 @@ This is achieved by creating a page and including it on it
 		    },
 ...
 ```
+
+comps-ct.jsonnet
+```
+    accts.library.line(
+	"tax-nic-deductions-off-payroll-working",
+	"HERE Off Payroll Working Tax & NIC deductions"
+    )
+	.in_year()
+	//.segment("expense-type", "administrative-expenses"),
+	.segment("business-name", "metadata.business.company-name")
+	.segment("business-type", "trade")
+	.segment("loss-reform", "post-loss-reform")
+	.segment("territory", "uk"),
+	
+    accts.library.line(
+	"gross-turnover-off-payroll-working",
+	"Gross Turnover from inside OPW engagements"
+    )
+	.in_year()
+	.segment("business-name", "metadata.business.company-name")
+	.segment("business-type", "trade")
+	.segment("loss-reform", "post-loss-reform")
+	.segment("territory", "uk"),
+
+    accts.library.sum(
+	"net-turnover-off-payroll-working",
+	"Net turnover from inside OPW engagements"
+    )
+	.in_year()
+	.segment("business-name", "metadata.business.company-name")
+	.segment("business-type", "trade")
+	.segment("loss-reform", "post-loss-reform")
+	.segment("territory", "uk"),
+```
+mapping-ct.jsonnet
+The following assume GnuCash has accounts in the structure being looked up
+```
+{
+    line_inputs +: {
+...
+	/********************
+	* Off Payroll
+	********************/
+
+	// added for Off Pay Roll reporting
+	// This sums the three accounts
+	"tax-nic-deductions-off-payroll-working": [
+	    "Expenses:Deductions from Gross from inside OPW:Off Payroll Working NI",
+	    "Expenses:Deductions from Gross from inside OPW:Off Payroll Working PAYE",
+	    "Expenses:Deductions from Gross from inside OPW:Off Payroll Working Net Pay",
+	],
+
+	// This is the calculation of the money received + the PAYE and NI reported to have been withheld by the client
+	"gross-turnover-off-payroll-working":  [
+	    "Revenue:Gross Turnover from inside OPW"
+	],
+    },
+    compound_inputs +: {
+...
+	// This should be Net Pay + PAYE + NI, but if there is a difference in money received and the addition, this will be non-zero.
+	// This is calculated from  'gross reported by client' - (Net Pay + PAYE + NI)
+        // assumes "tax-nic-deductions-off-payroll-working-rounded" has been sign reversed in accts-ct.jsonnet
+	"net-turnover-off-payroll-working":  [
+	   "gross-turnover-off-payroll-working-rounded",
+	   "tax-nic-deductions-off-payroll-working-rounded",
+	],
+```
+accts-ct.jsonnet
+_picking out the sign reversed extract_
+```
+        // Sign-reversal configuration for custom fields
+	.include_sign_reverse({
+...
+	    "tax-nic-deductions-off-payroll-working": true,
+...
+	}),
+
+```
+accts-ct.jsonnet
+```
+        // Add custom iXBRL tags
+	.include_tags({
+...
+	    "gross-turnover-off-payroll-working": "ct-comp:GrossTurnoverOffPayrollWorking",
+	    "tax-nic-deductions-off-payroll-working": "ct-comp:TaxNICDeductionsOffPayrollWorking",
+	    "net-turnover-off-payroll-working": "ct-comp:NetTurnoverOffPayrollWorking",
+	    "off-payroll-working-applicable": "ct-comp:OffPayrollWorkingApplicable",
+	})
+
+```
