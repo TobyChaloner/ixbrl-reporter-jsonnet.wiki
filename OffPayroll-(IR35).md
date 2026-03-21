@@ -96,6 +96,7 @@ Where _deductions_ included Net Pay + PAYE + Employee NIC.
 ## Off Payroll Working Applicable
 This is achieved by creating a page and including it on it 
 ```
+{
     element(c):: {
 	"kind": "page",
 	"elements": [
@@ -104,7 +105,7 @@ This is achieved by creating a page and including it on it
 		"title": "Off Payroll Working",
 		"facts": [
 
-		    // Notes about the "context": changeing report-period to trade-period - changes the dimension set that apply
+		    // changeing report-period to trade-period - changes the dimension set that apply
 		    // HMRC rejects 'is not dimensionally valid' when "report-period"
 		    // but accepts when "trade-period"
 		    {
@@ -115,7 +116,49 @@ This is achieved by creating a page and including it on it
 			"kind": "config-bool",
 			"key": "metadata.tax.fy1.off-payroll-working-applicable"
 		    },
-...
+
+		    //gross-turnover-off-payroll-working",
+		    {
+			"id": "gross-turnover-off-payroll-working",
+			"kind": "computation",
+			"description": "Gross Turnover Off Payroll Working",
+			"field": "-",
+			"context": "report-period",
+			"computation": "gross-turnover-off-payroll-working-rounded",
+			"period-config": "metadata.tax.period"
+		    },
+
+		    //tax-nic-deductions-off-payroll-working
+		    //PAYE and employee NI deductions
+		    {
+			"id": "tax-nic-deductions-off-payroll-working",
+			"kind": "computation",
+			"description": "Tax & NIC Deductions Off Payroll Working",
+			"field": "-",
+			"context": "report-period",
+			"computation": "tax-nic-deductions-off-payroll-working-rounded",
+			"period-config": "metadata.tax.period"
+		    },
+
+
+
+		    //net-turnover-off-payroll-working
+		    // This is the sum of gross-turnover less tax-nic-deductions
+		    {
+			"id": "net-turnover-off-payroll-working",
+			"kind": "computation",
+			"description": "Net Turnover Off Payroll Working",
+			"field": "-",
+			"context": "report-period",
+			"computation": "net-turnover-off-payroll-working",
+			"period-config": "metadata.tax.period"
+		    },
+
+        ]
+      }
+    ]
+  }
+}
 ```
 
 ### comps-ct.jsonnet
