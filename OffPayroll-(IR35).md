@@ -196,6 +196,44 @@ _picking out the sign reversed extract_
 ```
 accts-ct.jsonnet
 ```
+local elts = {
+...
+    // Report elements
+    "elements": [
+	{
+...
+	    // Elements in composite
+	    "elements": [
+...
+		{
+		    "element": "tax-chargeable"
+		},
+		{
+		    "element": "off-payroll-working"
+		},
+...
+	    ]
+	}
+    ]
+};
+
+
+// Accounts object
+local accts = {
+...
+    library:: l + {
+
+        // This adds a new element kind to the report, 'off-payroll-working'
+        // which is loaded from a local file
+        components +: {
+            "off-payroll-working"(c)::
+                local obj = import "off-payroll-working.jsonnet";
+                obj.element(c),
+        },
+    },
+...
+    accounts:: $.library.from_element_def(elts, self)
+...
         // Add custom iXBRL tags
 	.include_tags({
 ...
