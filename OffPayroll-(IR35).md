@@ -288,3 +288,22 @@ local accts = {
 	})
 
 ```
+### metadata-ct.jsonnet
+```
+{
+...
+    "tax": {
+        "fy1": {
+            "name": "FY1",
+...
+	    "off-payroll-working-applicable": true,
+        },
+        "fy2": {
+            "name": "FY2",
+...
+	    "off-payroll-working-applicable": true,
+        },
+```
+
+# TODO
+not sure how to have each year with its own off-payroll-working-applicable value, however since the value is only reported in the latest year, this line of thought is harmless.
