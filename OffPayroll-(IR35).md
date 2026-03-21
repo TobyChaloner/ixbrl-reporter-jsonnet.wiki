@@ -104,10 +104,6 @@ _New page_
 		"kind": "facttable",
 		"title": "Off Payroll Working",
 		"facts": [
-
-		    // changeing report-period to trade-period - changes the dimension set that apply
-		    // HMRC rejects 'is not dimensionally valid' when "report-period"
-		    // but accepts when "trade-period"
 		    {
 			"id": "off-payroll-working-applicable",
 			"description": "Off Payroll Working Applicable",
@@ -140,8 +136,6 @@ _New page_
 			"period-config": "metadata.tax.period"
 		    },
 
-
-
 		    //net-turnover-off-payroll-working
 		    // This is the sum of gross-turnover less tax-nic-deductions
 		    {
@@ -153,7 +147,6 @@ _New page_
 			"computation": "net-turnover-off-payroll-working",
 			"period-config": "metadata.tax.period"
 		    },
-
         ]
       }
     ]
