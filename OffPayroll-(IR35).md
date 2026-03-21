@@ -91,6 +91,7 @@ The following tags for Gross, net and deductions etc can be seen:
 A previous years CT600 generated using the HMRC tool used the maths: net = (Gross - Deductions).  
 Where _deductions_ included Net Pay + PAYE + Employee NIC.
 
+## Changes to files
 
 ## Off Payroll Working Applicable
 This is achieved by creating a page and including it on it 
@@ -117,7 +118,7 @@ This is achieved by creating a page and including it on it
 ...
 ```
 
-comps-ct.jsonnet
+### comps-ct.jsonnet
 ```
     accts.library.line(
 	"tax-nic-deductions-off-payroll-working",
@@ -150,7 +151,7 @@ comps-ct.jsonnet
 	.segment("loss-reform", "post-loss-reform")
 	.segment("territory", "uk"),
 ```
-mapping-ct.jsonnet
+### mapping-ct.jsonnet
 The following assume GnuCash has accounts in the structure being looked up
 ```
 {
@@ -183,7 +184,7 @@ The following assume GnuCash has accounts in the structure being looked up
 	   "tax-nic-deductions-off-payroll-working-rounded",
 	],
 ```
-accts-ct.jsonnet
+### accts-ct.jsonnet
 _picking out the sign reversed extract_
 ```
         // Sign-reversal configuration for custom fields
@@ -194,7 +195,7 @@ _picking out the sign reversed extract_
 	}),
 
 ```
-accts-ct.jsonnet
+### accts-ct.jsonnet
 ```
 local elts = {
 ...
