@@ -16,7 +16,7 @@ cd into directory companies_house_filing.
 
 copy config.json from companies-house-filing/   to ../my_accounts/ch-filing-config.json.  Later it will be identified to the tool via an argument.
 
-# Verify Communications and Credentials with Companies House
+## Verify Communications and Credentials with Companies House
 [Verify comms with Companies House](CoHseVerifyComms)
 
 ## submitting accounts to Companies House
