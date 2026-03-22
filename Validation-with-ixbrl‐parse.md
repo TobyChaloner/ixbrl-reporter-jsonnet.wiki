@@ -6,12 +6,7 @@ See the repo from cybermaggeddon
 
 ## linux install
 
-in a venv
-```
-git clone https://github.com/cybermaggedon/ixbrl-parse
-cd ixbrl-parse
-pip install .
-```
+[See repo Wiki](https://github.com/cybermaggedon/ixbrl-parse/wiki/xhtmlInRemoteDirectory_Ubuntu_Linux)
 
 ## using 
 _assuming your xhtml output is in ../my-accounts/accts-ct.xhtml_
