@@ -4,9 +4,9 @@
 
 See the repo from cybermaggeddon
 
-## linux install
+## install
 
-[See repo Wiki](https://github.com/cybermaggedon/ixbrl-parse/wiki/xhtmlInRemoteDirectory_Ubuntu_Linux)
+* [See repo Wiki](https://github.com/cybermaggedon/ixbrl-parse/wiki)
 
 ## using 
 _assuming your xhtml output is in ../my-accounts/accts-ct.xhtml_
