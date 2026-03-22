@@ -6,7 +6,7 @@ does not allow dimension
 
  because it is closed
 
-What is a closed xyz?
+What is a closed xyz? **TODO**
 
 
 ## CompanyTaxCalculation Error
