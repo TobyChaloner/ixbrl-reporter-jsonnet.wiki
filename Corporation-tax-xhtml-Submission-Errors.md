@@ -37,6 +37,8 @@ does not allow dimension '{http://www.hmrc.gov.uk/schemas/ct/comp/2024-01-01}Bus
 because it is closed.
 ```
 
+In this case, there a set of Dimensions which had been used for two different values.  The solution was to make the unique.  Once technique is to correctly add an Item1 or Item2 etc.
+
 # fixed value
 ```
        <Type>xbrl.dimensions.xbrldie:PrimaryItemDimensionallyInvalidError</Type>
