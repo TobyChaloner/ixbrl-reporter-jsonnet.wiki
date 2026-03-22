@@ -1,7 +1,7 @@
 
 
 
-## Installation
+## CT600 Tool Installation
 Assuming under a directory _accounts-ixbrl_ or something similar where ixbrl-reporter/ is also a subdirectory as is my-accounts/\
 See [CT600 wiki](https://github.com/cybermaggedon/ct600-fill/wiki)
 
@@ -34,6 +34,12 @@ Assuming spec.json has been copied from ct600-fill to  ../my-accounts/ and any t
 Note spec.json is used to map CT600 entries to xy coords in the pdf.  
 The Y values are from the bottom of the page.  
 If they are annoyingly out, tweak them manually using spec.json.  Subtracting 1 or 2 is often enough.
+
+# Trial Submission
+_using the makefile outlined below_\
+``` make ct-trial ```\
+or\
+``` ct-trial-formatted ```
 
 # Build Error messages
 ## ModuleNotFoundError: No module named 'ixbrl_parse' 
