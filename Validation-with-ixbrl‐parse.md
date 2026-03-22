@@ -1,5 +1,19 @@
 # parse ixbrl to dump out the ixbrl-tags
 
+## Benefit
+
+This allows you to see the tags associated with the tag that provides a value. 
+
+The following sort of sets of tags can be inferred (output abbreviated for brevity)
+```
+[ Period: 2023-09-01 - 2024-08-31, TurnoverRevenue: 11000.23 ]
+[ Period: 2023-09-01 - 2024-08-31, GrossProfitLoss 300.78 ]
+[ Period: 2023-09-01 - 2024-08-31, DetailedAnalysisDimension, Item1, CountriesRegionsDimension = UK, TurnoverRevenue = 0.0 ]
+[ Period: 2023-09-01 - 2024-08-31, BusinessTypeDimension = Trade, LossReformDimension = Post-lossReform, TerritoryDimension = UK, ProfitLossPerAccounts: -21.73 (GBP) ]
+[ Period: 2023-09-01 - 2024-08-31, BusinessTypeDimension = Trade, LossReformDimension = Post-lossReform, TerritoryDimension = UK, AdjustmentsDepreciation: 562.0 (GBP) ]
+
+```
+
 ## install
 
 * [See repo Wiki](https://github.com/cybermaggedon/ixbrl-parse/wiki)
