@@ -52,4 +52,6 @@ Set the made-up-date to today
 ```
 
 ## Exception: no such child: {http://www.govtalk.gov.uk/CM/envelope}Thoroughfare
+_Comms and credentials have been successfully proven_
+
 Given that this is a return field, the comms has been proven, so submission attempt can proceed.
