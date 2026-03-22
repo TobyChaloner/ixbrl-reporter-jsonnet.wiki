@@ -24,6 +24,7 @@ Assuming ixbrl-parse is in ../ixbrl-parse
 ```
 cd ct600
 export PYTHONPATH=../ixbrl-parse//:$PYTHONPATH
+pip install number-parser rdflib aiohttp 
 python -m ct600 --computations ../my-accounts/accts-ct.xhtml --output-form-values > ../my-accounts/form-values.yaml
 ```
 
