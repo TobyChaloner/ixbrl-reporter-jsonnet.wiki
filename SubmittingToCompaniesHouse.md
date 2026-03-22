@@ -19,6 +19,14 @@ copy config.json from companies-house-filing/   to ../my_accounts/ch-filing-conf
 # Verify Communications and Credentials with Companies House
 [Verify comms with Companies House](CoHseVerifyComms)
 
+## submitting accounts to Companies House
+made-up-date is best set to the date the accounts were signed to - the end of the period.
+
+
+**TBA**
+
+
+
 # Tactics
 * Avoid editing the download from github of the submission code (by having config.json in a different location). **what**
 
