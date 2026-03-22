@@ -28,7 +28,7 @@ made-up-date is best set to the date the accounts were signed to - the end of th
 
 
 # Tactics
-* Avoid editing the download from github of the submission code (by having config.json in a different location). **what**
+* The password 'authentication' should not be exposed within any version control system.  Recommend following the same strategy as used with Corporation Tax password [See](corp_tax_passwords_and_version_control)
 
 
 
