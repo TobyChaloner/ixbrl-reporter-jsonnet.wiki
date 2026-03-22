@@ -30,7 +30,7 @@ Normally gnucash saves file in an XML format.  There is an option to SaveAs _sql
 * [Submit to Companies house](SubmittingToCompaniesHouse)
 
 # Submit Corporation Tax CT600
-* [Submitting CT600](SubmittingCT600)
+* [Submitting CT600](https://github.com/cybermaggedon/ixbrl-reporter-jsonnet/wiki/SubmittingCT600)
 
 
 
