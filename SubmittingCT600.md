@@ -48,50 +48,28 @@ The Y values are from the bottom of the page.
 If they are annoyingly out, tweak them manually using spec.json.  Subtracting 1 or 2 is often enough.
 
 # Build Error messages
-
-
 ## ModuleNotFoundError: No module named 'ixbrl_parse' 
-Need to install [ixbrl-parse](https://github.com/cybermaggedon/ixbrl-parse)
+[Install cybermaggedon's ixbrl_parse](https://github.com/cybermaggedon/ixbrl-parse/wiki/Install_Ubuntu_Linux)
 
-```
-git clone git@github.com:cybermaggedon/ixbrl-parse.git ixbrl-parse
-```
-linux
-```
-    export PYTHONPATH=$/path/to/ixbrl-parse//:$PYTHONPATH
-```
-
-Windows
-
-```
-    set PYTHONPATH=C:\path\to\dirWithScripts\;%PYTHONPATH%
-```
-
-## ModuleNotFoundError: No module named 'number_parser'
-* [install number-parser](https://pypi.org/project/number-parser/)
-```
-pip install number-parser
-```
-## ModuleNotFoundError: No module named 'rdflib'
-https://pypi.org/project/rdflib/
-```
-pip install rdflib
-```
-## ModuleNotFoundError: No module named 'aiohttp'
-https://pypi.org/project/aiohttp/
-```
-pip install aiohttp
-```
 # upload response error messages
 ## <Text>Parsing Error : Element ' ... GatewayTest' has a value which does not match the fixed value defined in the DTD/Schema.</Text>
-The test message url is pointing to live submission server.  Change in config file from\
-"url": "https://transaction-engine.tax.service.gov.uk/submission",\
-to\
-"url": "https://test-transaction-engine.tax.service.gov.uk/submission",\
+The test message url is pointing to live submission server. config file should have\
+```
+    "url": "https://transaction-engine.tax.service.gov.uk/submission",\
+    "test-flag": "0",
+```
 
 ## <Text>Authentication Failure. The supplied user credentials failed validation for the requested service.</Text>
+Ensure the following are correct for HMRC Corporation Tax login.  Try a manual login to check.
+```
+    "username": "123456789123", // is the Government Gateway user ID which looks like a 12 character identity": "EC8...",
+    "password" : "TBA", // is the password associated with this login
+    "url": "https://transaction-engine.tax.service.gov.uk/submission",
+    "class": "HMRC-CT-CT600-TIL", // The following without -TIL becomes a live submission
+```
 
 # XML errors
+_Its not always obvious about whether the CT600 is at fault or the XHTML_\
 Cut and paste the XML into response.xml
 ```xmllint --format response.xml```
 
