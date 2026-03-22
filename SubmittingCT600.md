@@ -2,10 +2,8 @@
 
 
 ## Installation
-Assuming under a directory _accounts-ixbrl_ or something similar where ixbrl-reporter/ is also a subdirectory as is my-accounts/
-```
-git clone git@github.com:cybermaggedon/ct600.git ct600
-```
+Assuming under a directory _accounts-ixbrl_ or something similar where ixbrl-reporter/ is also a subdirectory as is my-accounts/\
+See [CT600 wiki](https://github.com/cybermaggedon/ct600-fill/wiki)
 
 ## Dependencies
 * [ixbrl-parse](https://github.com/cybermaggedon/ixbrl-parse)
