@@ -173,6 +173,7 @@ ch-filing-config.json: credentials/ch-filing-config.jsonnet    credentials/ch-lo
 # Assumptions
 * You are running in a python Virtual Environment (venv)
 * The tool _xmllint_ has been installed
+* Your building your login credentials into ch-filing-config.json from a subdirectory called credentials
 
 # Versions used
 * ixbrl-parse 0.10.1
