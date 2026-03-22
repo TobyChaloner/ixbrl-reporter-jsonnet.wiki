@@ -45,6 +45,9 @@ In this case, there a set of Dimensions which had been used for two different va
 ##        <Text>Inconsistent duplicate fact values (dpl:DescriptionActivity)</Text>
         <Location>Computations</Location>
 
+In this case, there a set of Dimensions which had been used for two different values.  The solution was to make the unique.  
+* One technique is to correctly add an Item1 or Item2 etc.
+* Where the duplicate is not needed, it can be removed to fix this error.
 
 
 # Tips
