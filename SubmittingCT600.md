@@ -1,6 +1,4 @@
 
-## Reference
-[HMRC page with the CT600 form 2025](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3)
 
 
 ## Installation
@@ -28,17 +26,9 @@ pip install number-parser rdflib aiohttp
 python -m ct600 --computations ../my-accounts/accts-ct.xhtml --output-form-values > ../my-accounts/form-values.yaml
 ```
 
-## Verification 
-Using the viewer ct600-fill
-```
-git clone git@github.com:cybermaggedon/ct600-fill.git ct600-fill
-pip install PyPDF2
-export PYTHONPATH=.//:$PYTHONPATH
-pip install reportlab
-cd ct600-fill
-python scripts/ct600-fill --ct600 ../my-accounts/CT600.pdf --spec ../my-accounts/spec.json --input ../my-accounts/form-values.yaml --output ../output.pdf
-```
-Assuming that the CT600.pdf in ct600-fill is the latest from [HMRC page with the CT600 form (2026)](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3) and it has been downloaded to ../my-accounts/
+## Verification of the CT600 form entries
+Viewing the populated CT600 pdf is effectively done using the viewer [ct600-fill](https://github.com/cybermaggedon/ct600-fill/wiki)\
+Assuming that the CT600.pdf in ct600-fill is the latest from [HMRC page with the CT600 form (2026)](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3) and it has been downloaded 
 
 Assuming spec.json has been copied from ct600-fill to  ../my-accounts/ and any tweaks to improve readability added.
 
@@ -70,6 +60,7 @@ Ensure the following are correct for HMRC Corporation Tax login.  Try a manual l
 
 # XML errors
 _Its not always obvious about whether the CT600 is at fault or the XHTML_\
+The error messages don't seem to be about the XHTML, until the CT600 is correct.\
 Cut and paste the XML into response.xml
 ```xmllint --format response.xml```
 
@@ -152,6 +143,10 @@ ch-filing-config.json: credentials/ch-filing-config.jsonnet    credentials/ch-lo
 * You are running in a python Virtual Environment (venv)
 * The tool _xmllint_ has been installed
 * Your building your login credentials into ch-filing-config.json from a subdirectory called credentials
+
+## Reference
+[HMRC page with the CT600 form 2025](https://www.gov.uk/government/publications/corporation-tax-company-tax-return-ct600-2015-version-3)
+
 
 # Versions used
 * ixbrl-parse 0.10.1
