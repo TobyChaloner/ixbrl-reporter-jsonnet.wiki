@@ -1,8 +1,4 @@
-# parse ixbrl
-
-# ixbrl-dump
-
-See the repo from cybermaggeddon
+# parse ixbrl to dump out the ixbrl-tags
 
 ## install
 
@@ -15,7 +11,7 @@ ixbrl-dump ../my-accounts/accts-ct.xhtml
 ```
 It produced output like
 ```
-Entity: 02844556 (http://www.companieshouse.gov.uk/)
+Entity: 01844556 (http://www.companieshouse.gov.uk/)
     Instant: 2025-09-01
         Dimension: {http://www.hmrc.gov.uk/schemas/ct/comp/2024-01-01}BusinessTypeDimension = {http://www.hmrc.gov.uk/schemas/ct/comp/2024-01-01}Company
         - {http://www.hmrc.gov.uk/schemas/ct/comp/2024-01-01}NameOfProductionSoftware: ixbrl-reporter
