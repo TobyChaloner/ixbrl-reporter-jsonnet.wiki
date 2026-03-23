@@ -2,7 +2,7 @@
 
 ## RUNTIME ERROR: Dependency error A
 
-I am seeing
+Error reported was...
 ```
 RUNTIME ERROR: Dependency error A
 	../ixbrl-reporter-jsonnet/lib/computations.libsonnet:(50:8)-(56:41)	function <anonymous>
@@ -10,6 +10,7 @@ RUNTIME ERROR: Dependency error A
 	../ixbrl-reporter-jsonnet/lib/base.libsonnet:(165:13)-(171:7)	object <anonymous>
 	During manifestation
 ```
+In mappings-ct.jsonnet a new *line_input* had been added...
 ```
     line_inputs +: {
 ...
@@ -29,7 +30,21 @@ RUNTIME ERROR: Dependency error A
 
     },
 ```
-I have not added any code anywhere else.
+Solution:
+add a calculation to comps-ct.jsonnet
+```
+    accts.library.line(
+	"tax-nic-deductions-off-payroll-working",
+	"Off Payroll Working Tax & NIC deductions"
+    )
+	.in_year()
+	.segment("business-name", "metadata.business.company-name")
+	.segment("business-type", "trade")
+	.segment("loss-reform", "post-loss-reform")
+	.segment("territory", "uk"),
+	
+```
+
 
 ## RUNTIME ERROR: field does not exist: line
 my_accounts/comps-ch.jsonnet:**8**:5-15	thunk <v>\
