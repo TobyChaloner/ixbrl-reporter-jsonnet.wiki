@@ -54,7 +54,11 @@ The **8** above gives the line with the issue
 ```
     accts.line("loans-from-directors", "Loans from directors").at_end(),
 ```
-should have had in comps
+### Missing comp
+check if you have in comps
 ```
     accts.library.line("loans-from-directors", "Loans from directors").at_end(),
 ```
+### Wrong comp
+Could be you have ``` accts.library.line(...) ``` when you should have ``` accts.library.sum(...) ```\
+This problem occurs when the name is in compound_inputs section
