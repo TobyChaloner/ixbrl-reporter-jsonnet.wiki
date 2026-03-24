@@ -50,15 +50,15 @@ add a calculation to comps-ct.jsonnet
 my_accounts/comps-ch.jsonnet:**8**:5-15	thunk <v>\
 The **8** above gives the line with the issue
 
- the following was wrong
+For example: The following was causing the issue
 ```
     accts.line("loans-from-directors", "Loans from directors").at_end(),
 ```
-### Missing comp
-check if you have in comps
+### Bad comp lookup
+Could have been that in comps the following was needed
 ```
     accts.library.line("loans-from-directors", "Loans from directors").at_end(),
 ```
-### Wrong comp
+### Incompatible comp
 Could be you have ``` accts.library.line(...) ``` when you should have ``` accts.library.sum(...) ```\
 This problem occurs when the name is in compound_inputs section
