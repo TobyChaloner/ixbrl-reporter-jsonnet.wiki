@@ -1,4 +1,6 @@
-# Getting ixbrl-reporter and ixbrl-reporter-jsonnet installed needed to produce a Corporate Tax / Companies House example within Ubuntu 24.04
+# Install ixbrl-reporter-jsonnet
+**ixbrl-reporter-jsonnet** requires **ixbrl-reporter** to be  installed to produce the Corporate Tax file and also the Companies House file\
+This example assumes Ubuntu 24.04\
 _This only installs the toolkit_
 
 ## The Procedure
