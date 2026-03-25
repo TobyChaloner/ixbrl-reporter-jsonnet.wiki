@@ -15,3 +15,7 @@ See lib/base.libsonnet
         zero_if_less_than_zero():: self + { "zero-if": "less-than-zero" },
         zero_if_greater_than_zero():: self + { "zero-if": "greater-than-zero" },
 ```
+
+## reverse_sign()
+## note(n)
+## segment(k, v)
