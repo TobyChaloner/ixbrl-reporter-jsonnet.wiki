@@ -19,3 +19,4 @@ See lib/base.libsonnet
 ## reverse_sign()
 ## note(n)
 ## segment(k, v)
+Each call adds a separate _Dimension_
