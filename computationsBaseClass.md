@@ -1,7 +1,7 @@
 # Baseclass of computations 
 _provides a number of base class functions which are inherited by line, sum, group etc_
 See lib/base.libsonnet
-
+```
        note(n):: self + { note: n },
         segment(k, v)::
             local elt = { [k]: v };
@@ -14,3 +14,4 @@ See lib/base.libsonnet
         suppress_if_zero():: self + { "suppress-if-zero": true },
         zero_if_less_than_zero():: self + { "zero-if": "less-than-zero" },
         zero_if_greater_than_zero():: self + { "zero-if": "greater-than-zero" },
+```
