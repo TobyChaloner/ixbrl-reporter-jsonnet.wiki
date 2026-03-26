@@ -36,17 +36,19 @@ following the instructions
 
 **TBA**
 * The file real-world.gnucash needs to end up in a sub directory real-world. With a path of  my-accounts/real-world/real-world.gnucash
-* Please populate some dummy figures in the gnucash for years **TBA**
+* Please populate some dummy figures in the gnucash for years 1st Jan 2022 and 1st Jan 2023.
 * Please assure the gnucash has finally had a Save As 'sqlite3' format.
 
 ### Build the ixbrl accounting report
 ```
-make -f Makefile.example-accts  JSONNET_DATA=../ixbrl-reporter-jsonnet
+make -f Makefile  JSONNET_DATA=../ixbrl-reporter-jsonnet accts.xhtml
+make -f Makefile  JSONNET_DATA=../ixbrl-reporter-jsonnet corptax.xhtml
 ```
 
-* view the result
+* view the results
 ```
- firefox example-accts.xhtml
+firefox accts.xhtml
+firefox corptax.xhtml
 ```
 
 
