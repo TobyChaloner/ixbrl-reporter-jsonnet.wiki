@@ -1,3 +1,27 @@
+# Install tool to support submission
+_assuming you start in your directory .../my-accounts/_
+## Ubuntu
+```
+cd ..
+git clone https://github.com/cybermaggedon/companies-house-filing
+```
+## Windows
+## Mac
+
+Folder or directory structure looks like
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: neutral
+---
+graph TD;
+top[Containing directory]
+top-->my-accounts;
+top-->companies-house-filing;
+top --> ixbrl-reporter;
+top --> ixbrl-reporter-jsonnet;
+```
 
 # Authentication - obtaining 
 
