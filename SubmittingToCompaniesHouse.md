@@ -37,7 +37,7 @@ An email will arrive with both
 
 # Process
 
-* Assuming you have your _accounts.xhtml_ in a directory called _my-accounts/_ and _companies_house_filing/_ is a fellow child directory.
+* Assuming you have your _accts.xhtml_ in a directory called _my-accounts/_ and _companies_house_filing/_ is a fellow child directory.
 * Assuming you have followed [PrepareCompaniesHouseFile], so have the Makefile and credentials subdirectory.
 
 Folder or directory structure assumed to look like
