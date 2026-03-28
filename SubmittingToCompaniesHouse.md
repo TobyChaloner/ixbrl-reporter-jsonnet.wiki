@@ -84,7 +84,7 @@ make -f Makefile ch-trial
 
 
 # Tactics
-* The password 'authentication' should not be exposed within any version control system.  Recommend following the same strategy as used with Corporation Tax password [See](corp_tax_passwords_and_version_control)
+* The password 'authentication' should not be exposed within any version control system.
 
 
 
