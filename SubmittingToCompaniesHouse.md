@@ -89,4 +89,4 @@ make -f Makefile companies-house-submit-accounts
 
 
 ## Using version
-[v0.3.0](https://github.com/cybermaggedon/companies-house-filing/releases/tag/v0.3.0)
+companies-house-filing [v0.3.0](https://github.com/cybermaggedon/companies-house-filing/releases/tag/v0.3.0)
