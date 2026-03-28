@@ -64,22 +64,22 @@ my-accounts-->real-world;
 ## submitting accounts to Companies House
 made-up-date is best set to the date the accounts were signed to - the end of the period.
 
+RW: All dates ("made-up-date", "date-signed", and "date"), need to be today's date
 
 
 In the file _my-accounts/credentials/ch-local-credentials.jsonnet_ set the following dates
 ```
-    "made-up-date": "2026-03-26", // For initial test the made-up-date should be the end of the period
+    "made-up-date": "2026-03-26", 
     "date-signed": "2026-03-26",
     "date": "2026-03-26",
 ```
 in a shell, run the following
 ```
 cd my-accounts
-make -f Makefile ch-trial
+make -f Makefile companies-house-submit-accounts
 ```
 
 
-**TBA**
 
 
 
