@@ -58,9 +58,17 @@ my-accounts-->credentials;
 my-accounts-->real-world;
 ```
 
-In the file _my-accounts/credentials/ch-local-credentials.jsonnet_ set the following dates to today
+## Verify Communications and Credentials with Companies House
+[Verify comms with Companies House](CoHseVerifyComms)
+
+## submitting accounts to Companies House
+made-up-date is best set to the date the accounts were signed to - the end of the period.
+
+
+
+In the file _my-accounts/credentials/ch-local-credentials.jsonnet_ set the following dates
 ```
-    "made-up-date": "2026-03-26", // For initial test the made-up-date should all be today
+    "made-up-date": "2026-03-26", // For initial test the made-up-date should be the end of the period
     "date-signed": "2026-03-26",
     "date": "2026-03-26",
 ```
@@ -69,12 +77,6 @@ in a shell, run the following
 cd my-accounts
 make -f Makefile ch-trial
 ```
-
-## Verify Communications and Credentials with Companies House
-[Verify comms with Companies House](CoHseVerifyComms)
-
-## submitting accounts to Companies House
-made-up-date is best set to the date the accounts were signed to - the end of the period.
 
 
 **TBA**
