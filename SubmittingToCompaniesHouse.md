@@ -34,7 +34,8 @@ An email will arrive with the above
 
 # Process
 
-Assuming you have your accounts.xhtml in a directory called my_accounts/ and companies_house_filing/ is a fellow child directory.
+* Assuming you have your accounts.xhtml in a directory called my_accounts/ and companies_house_filing/ is a fellow child directory.
+* Assuming you have copied 
 
 cd into directory companies_house_filing.
 
