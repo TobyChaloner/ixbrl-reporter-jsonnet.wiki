@@ -62,9 +62,9 @@ my-accounts-->real-world;
 [Verify comms with Companies House](CoHseVerifyComms)
 
 ## submitting accounts to Companies House
-made-up-date is best set to the date the accounts were signed to - the end of the period.
-
-RW: All dates ("made-up-date", "date-signed", and "date"), need to be today's date
+> > * made-up-date is best set to the date the accounts were signed to - the end of the period.
+> > * **OR**
+> > * RW: All dates ("made-up-date", "date-signed", and "date"), need to be today's date
 
 
 In the file _my-accounts/credentials/ch-local-credentials.jsonnet_ set the following dates
