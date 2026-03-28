@@ -38,11 +38,37 @@ An email will arrive with both
 # Process
 
 * Assuming you have your _accounts.xhtml_ in a directory called _my-accounts/_ and _companies_house_filing/_ is a fellow child directory.
-* Assuming you have copied 
+* Assuming you have followed [PrepareCompaniesHouseFile], so have the Makefile and credentials subdirectory.
 
-cd into directory companies_house_filing.
+Folder or directory structure assumed to look like
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: neutral
+---
+graph TD;
+top[Containing directory]
+top-->my-accounts;
+top-->companies-house-filing;
+top --> ixbrl-reporter;
+top --> ixbrl-reporter-jsonnet;
+my-accounts-->my_accounts;
+my-accounts-->credentials;
+my-accounts-->real-world;
+```
 
-copy config.json from companies-house-filing/   to ../my_accounts/ch-filing-config.json.  Later it will be identified to the tool via an argument.
+In the file _my-accounts/credentials/ch-local-credentials.jsonnet_ set the following dates to today
+```
+    "made-up-date": "2026-03-26", // For initial test the made-up-date should all be today
+    "date-signed": "2026-03-26",
+    "date": "2026-03-26",
+```
+in a shell, run the following
+```
+cd my-accounts
+make -f Makefile ch-trial
+```
 
 ## Verify Communications and Credentials with Companies House
 [Verify comms with Companies House](CoHseVerifyComms)
