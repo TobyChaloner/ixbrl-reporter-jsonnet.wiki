@@ -6,8 +6,11 @@ cd ..
 git clone https://github.com/cybermaggedon/companies-house-filing
 ```
 ## Windows
+TBA
 ## Mac
+TBA
 
+---
 Folder or directory structure looks like
 ```mermaid
 ---
@@ -25,16 +28,16 @@ top --> ixbrl-reporter-jsonnet;
 
 # Authentication - obtaining 
 
-[Link to how to apply for presenter ID and authentication value](https://www.gov.uk/guidance/apply-to-file-with-companies-house-using-software)
-* Follow the wizard, this toolkit does not require a credit account
+[Link to how to apply to Companies House for presenter ID and presenter code](https://www.gov.uk/guidance/apply-to-file-with-companies-house-using-software)
+* Follow the wizard, (Note that this toolkit does not require a credit account)
+
+An email will arrive with both
   * presenter ID
   * presenter code
 
-An email will arrive with the above
-
 # Process
 
-* Assuming you have your accounts.xhtml in a directory called my_accounts/ and companies_house_filing/ is a fellow child directory.
+* Assuming you have your _accounts.xhtml_ in a directory called _my-accounts/_ and _companies_house_filing/_ is a fellow child directory.
 * Assuming you have copied 
 
 cd into directory companies_house_filing.
