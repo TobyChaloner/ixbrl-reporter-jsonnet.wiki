@@ -62,26 +62,33 @@ my-accounts-->real-world;
 [Verify comms with Companies House](CoHseVerifyComms)
 
 ## submitting accounts to Companies House
-> > * made-up-date is best set to the date the accounts were signed to - the end of the period.
-> > * **OR**
-> > * RW: All dates ("made-up-date", "date-signed", and "date"), need to be today's date
-
 
 In the file _my-accounts/credentials/ch-local-credentials.jsonnet_ set the following dates
 ```
-    "made-up-date": "2026-03-26", 
+    "made-up-date": "2025-08-31", 
     "date-signed": "2026-03-26",
     "date": "2026-03-26",
 ```
-in a shell, run the following
+* made-up-date should be set to the date the accounts were made up to - (the end of the period).
+* date-signed set to today or the date the accounts were signed on
+* date is today
+
+
+Once set in a shell, run the following legally binding submission
 ```
 cd my-accounts
 make -f Makefile companies-house-submit-accounts
 ```
+The successful submission returns something like
+> Submission completed.\
+> Submission ID is: S00001
 
-
-
-
+About an hour later, check if the submission has been accepted by calling, replacing the S00001 with the above submission ID.
+```
+make -f Makefile companies-house-check-submission SUBMISSION_ID=S00001
+```
+A successful answer looks like
+> E0000037417-S00001: ACCEPT
 
 # Tactics
 * The password 'authentication' should not be exposed within any version control system.
