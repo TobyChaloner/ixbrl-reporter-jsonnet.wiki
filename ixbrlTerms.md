@@ -29,6 +29,29 @@ The Dimension Comeuppance's value is Example Biz Ltd.
 </details>
 
 <details>
+<summary>Hypercubes</summary>
+
+There are 2 hypercubes.<BR>
+We are only likely to be interested in the ‘Detailed profit and loss [Hypercube]’.
+
+Detailed P&L data must only be tagged with dimension tags from dimensions contained in the Detailed P&L Hypercubes.<BR>
+The two Hypercubes for Detailed P&L data are ‘Detailed profit and loss [Hypercube]’ and ‘Detailed profit and loss account reserve [Hypercube]’. (The latter Hypercube is only in the GAAP DPL taxonomy.)
+
+<a href="https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf">Detailed Profit and Loss XBRL Taxonomies – User Guide</a> Section 3.2
+</details>
+
+<details>
+<summary>Hypercube dimension tags</summary>
+
+Each Hypercube has its own set of 'dimension tags'.  Some useful ones are:-
+
+* Activity eg ‘Mining and quarrying’
+* Expense type - This distinguishes, where required, between cost of sales, distribution costs and administrative expenses.
+* Detailed analysis - The use of this ‘anonymous’ dimension enables the tagging of information for which no specific tag exists in the DPL taxonomies.
+</details>
+
+
+<details>
 <summary>Segment</summary>
 Each Context has a Segment.  Each Segment has one or more Dimensions.  The Dimensions in each Segment must be unique.  Like mathematical set theory.  No two Segments can have the same set of Dimensions.<BR>
 Caveat: You can repeat a Segment with the same Dimensions, but only if all the values are identical.  
@@ -57,7 +80,7 @@ Caveat: You can repeat a Segment with the same Dimensions, but only if all the v
 
 <details>
 <summary>Taxonomy schema</summary>
-A taxonomy is a means to hierachically classify a series of related decomposable concepts.
+A taxonomy is a means to hierarchically classify a series of related decomposable concepts.
 
 The schema defines how these are to be communicated/represented.
 
