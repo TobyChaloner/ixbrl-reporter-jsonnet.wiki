@@ -19,13 +19,19 @@ A single dimension, which is the 'business type', in this case 'Company'. <BR>
 </details>
 
 <details>
-<summary>Title</summary>
-.
+<summary>Dimension</summary>
+A dimension is a single value, one member of a segment (which contains many dimensions)
+eg
+<code>
+CompanyName: Example Biz Ltd.
+</code>
+The Dimension CompanyName's value is Example Biz Ltd.
 </details>
 
 <details>
-<summary>Title</summary>
-.
+<summary>Segment</summary>
+Each Context has a Segment.  Each Segment has one or more Dimensions.  The Dimensions in each Segment must be unique.  Like mathematical set theory.  No two Segments can have the same set of Dimensions.<BR>
+Caveat: You can repeat a Segment with the same Dimensions, but only if all the values are identical.  
 </details>
 
 <details>
