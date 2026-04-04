@@ -2,7 +2,7 @@
 
 <details>
 <summary>Context</summary>
-Every value in IXBRL has a 'context' which defines the basis it operates within.<BR>
+Every <B>value</B> in IXBRL has a 'context' which defines the basis it operates within.<BR>
 Context is defined by an entity, time and segment.  Segment means a set of dimensions.<BR>
 You can the ixbrl-dump tool to see the full context stack of a value; The tool shows every value indented with elements from the context.  
 <code>
@@ -25,7 +25,7 @@ eg
 <code>
 CompanyName: Example Biz Ltd.
 </code>
-The Dimension Comeuppance's value is Example Biz Ltd.
+The Dimension CompanyName's value is Example Biz Ltd.
 </details>
 
 <details>
@@ -58,20 +58,6 @@ Caveat: You can repeat a Segment with the same Dimensions, but only if all the v
 </details>
 
 
-<details>
-<summary>Title</summary>
-.
-</details>
-
-<details>
-<summary>Title</summary>
-.
-</details>
-
-<details>
-<summary>Title</summary>
-.
-</details>
 
 
 <details>
@@ -113,3 +99,19 @@ When you create a comp for a line where the business-type is company, It appears
 When you create a comp for a line where the business-type is management-expenses, It appears you don't provide extra segments
 </details>
 
+
+# Common Dimensions
+<details>
+<summary>territory</summary>
+Examples when one should declare territory against a line, include <BR>
+Business Type: trade
+</details>
+
+<!--
+
+<details>
+<summary>Title</summary>
+.
+</details>
+
+-->
