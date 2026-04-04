@@ -57,10 +57,6 @@ Each Context has a Segment.  Each Segment has one or more Dimensions.  The Dimen
 Caveat: You can repeat a Segment with the same Dimensions, but only if all the values are identical.  
 </details>
 
-<details>
-<summary>Title</summary>
-.
-</details>
 
 <details>
 <summary>Title</summary>
@@ -87,4 +83,33 @@ The schema defines how these are to be communicated/represented.
 Have a google of Taxonomy and schema
 </details>
 
+
+# Common Segments
+
+<details>
+<summary>Business Type: trade</summary>
+When you create a comp for a line where the business-type is trade, it would seem that you have to also provide Dimensions business-name, loss-reform and territory: eg
+<code>
+  accts.library.line(
+	"adjustments-exempt-dividends",
+	"Tax exempt dividends income deducted"
+  )
+	.in_year()
+	.reverse_sign()
+	.segment("business-name", "metadata.business.company-name")
+	.segment("business-type", "trade")
+	.segment("loss-reform", "post-loss-reform")
+	.segment("territory", "uk"),
+</code>
+</details>
+
+<details>
+<summary>Business Type: company</summary>
+When you create a comp for a line where the business-type is company, It appears you don't provide extra segments
+</details>
+
+<details>
+<summary>Business Type: management-expenses</summary>
+When you create a comp for a line where the business-type is management-expenses, It appears you don't provide extra segments
+</details>
 
