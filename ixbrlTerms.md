@@ -1,8 +1,8 @@
-# IXBRL Things
+# IXBRL Terminology
 
 <details>
 <summary>Context</summary>
-Every value in XBRL has a 'context' which defines the basis it operates within.<BR>
+Every value in IXBRL has a 'context' which defines the basis it operates within.<BR>
 Context is defined by an entity, time and segment.  Segment means a set of dimensions.<BR>
 You can the ixbrl-dump tool to see the full context stack of a value; The tool shows every value indented with elements from the context.  
 <code>
@@ -25,7 +25,7 @@ eg
 <code>
 CompanyName: Example Biz Ltd.
 </code>
-The Dimension CompanyName's value is Example Biz Ltd.
+The Dimension Comeuppance's value is Example Biz Ltd.
 </details>
 
 <details>
