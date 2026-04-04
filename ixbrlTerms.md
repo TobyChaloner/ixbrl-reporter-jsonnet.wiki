@@ -1,5 +1,19 @@
 # IXBRL Terminology
 
+<!-- ****************************************************** 
+     ******************************************************  -->
+<details>
+<summary>Anonymous dimension</summary>
+
+The only technical innovation in the DPL taxonomies is the introduction of an ‘anonymous’ dimension,
+the ‘Detailed analysis’ dimension. Aside from the ‘Total items’ default tag, this contains the tags ‘Item1’ through to ‘Item 40’. The dimension may be used with any line item tag in the DPL taxonomies. It allows users to tag individual data items for which no specific tag exists in the DPL taxonomy.
+
+<a href="https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf">Detailed Profit and Loss XBRL Taxonomies – User Guide</a>
+Section 3.1
+</details>
+
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Context</summary>
 Every <B>value</B> in IXBRL has a 'context' which defines the basis it operates within.<BR>
@@ -18,6 +32,15 @@ The time reference.  Time can be a period or a point in time.  In this case, it'
 A single dimension, which is the 'business type', in this case 'Company'. <BR>
 </details>
 
+<!-- ****************************************************** 
+     ******************************************************  -->
+<details>
+<summary>Detailed analysis dimension</summary>
+See Anonymous dimension
+</details>
+
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Dimension</summary>
 A dimension is a single value, one member of a segment (which contains many dimensions)
@@ -28,6 +51,8 @@ CompanyName: Example Biz Ltd.
 The Dimension CompanyName's value is Example Biz Ltd.
 </details>
 
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Hypercubes</summary>
 
@@ -40,6 +65,8 @@ The two Hypercubes for Detailed P&L data are ‘Detailed profit and loss [Hyperc
 <a href="https://assets.publishing.service.gov.uk/media/5a7f9dc6ed915d74e33f7845/dpl-guide.pdf">Detailed Profit and Loss XBRL Taxonomies – User Guide</a> Section 3.2
 </details>
 
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Hypercube dimension tags</summary>
 
@@ -50,16 +77,28 @@ Each Hypercube has its own set of 'dimension tags'.  Some useful ones are:-
 * Detailed analysis - The use of this ‘anonymous’ dimension enables the tagging of information for which no specific tag exists in the DPL taxonomies.
 </details>
 
+<!-- ****************************************************** 
+     ******************************************************  -->
+<details>
+<summary>Item1 tag</summary>
+See Anonymous dimension
+</details>
 
+
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Segment</summary>
-Each Context has a Segment.  Each Segment has one or more Dimensions.  The Dimensions in each Segment must be unique.  Like mathematical set theory.  No two Segments can have the same set of Dimensions.<BR>
+Each Context has a Segment.  Each Segment has one or more Dimensions.<BR>
+The Dimensions in each Segment must be unique.  Like mathematical set theory.  No two Segments can have the same set of Dimensions.<BR>
 Caveat: You can repeat a Segment with the same Dimensions, but only if all the values are identical.  
 </details>
 
 
 
 
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Taxonomy schema</summary>
 A taxonomy is a means to hierarchically classify a series of related decomposable concepts.
@@ -72,6 +111,8 @@ Tip: Have a google of Taxonomy and schema
 
 # Common Segments
 
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Business Type: trade</summary>
 When you create a comp for a line where the business-type is trade, it would seem that you have to also provide Dimensions business-name, loss-reform and territory: eg
@@ -89,11 +130,15 @@ When you create a comp for a line where the business-type is trade, it would see
 </code>
 </details>
 
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Business Type: company</summary>
 When you create a comp for a line where the business-type is company, It appears you don't provide extra segments
 </details>
 
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>Business Type: management-expenses</summary>
 When you create a comp for a line where the business-type is management-expenses, It appears you don't provide extra segments
@@ -101,6 +146,8 @@ When you create a comp for a line where the business-type is management-expenses
 
 
 # Common Dimensions
+<!-- ****************************************************** 
+     ******************************************************  -->
 <details>
 <summary>territory</summary>
 Examples when one should declare territory against a line, include <BR>
