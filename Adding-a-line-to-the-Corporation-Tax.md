@@ -10,9 +10,8 @@ I want to provide them with ixrbl tagged figures to show return figures.
 
 ## Terms and Concepts
 
-<details>
-<summary></summary>
-</details>
+
+
 
 <details>
 <summary>minimum iXBRL tagging list</summary>
