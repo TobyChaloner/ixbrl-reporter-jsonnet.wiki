@@ -66,7 +66,7 @@ A taxonomy is a means to hierarchically classify a series of related decomposabl
 
 The schema defines how these are to be communicated/represented.
 
-Have a google of Taxonomy and schema
+Tip: Have a google of Taxonomy and schema
 </details>
 
 
