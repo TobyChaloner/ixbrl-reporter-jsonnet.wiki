@@ -1,0 +1,61 @@
+# IXBRL Things
+
+<details>
+<summary>Context</summary>
+Every value in XBRL has a 'context' which defines the basis it operates within.<BR>
+Context is defined by an entity, time and segment.  Segment means a set of dimensions.<BR>
+You can the ixbrl-dump tool to see the full context stack of a value; The tool shows every value indented with elements from the context.  
+<code>
+Entity: 12345678 
+    Instant: 2021-03-01
+        Dimension: {...}BusinessTypeDimension = {...}Company
+        - {...}CompanyName: Example Biz Ltd.
+        - {...}TaxReference: 8596148860
+</code>
+The value CompanyName set to Example Biz Ltd.  Its context is...<BR>
+The entity.  This uses the UK's way of defining which business we're referring to which is to use the Companies House number<BR>
+The time reference.  Time can be a period or a point in time.  In this case, it's a point in time which is, We suspect, the report issue date
+A single dimension, which is the 'business type', in this case 'Company'. <BR>
+</details>
+
+<details>
+<summary>Title</summary>
+.
+</details>
+
+<details>
+<summary>Title</summary>
+.
+</details>
+
+<details>
+<summary>Title</summary>
+.
+</details>
+
+<details>
+<summary>Title</summary>
+.
+</details>
+
+<details>
+<summary>Title</summary>
+.
+</details>
+
+<details>
+<summary>Title</summary>
+.
+</details>
+
+
+<details>
+<summary>Taxonomy schema</summary>
+A taxonomy is a means to hierachically classify a series of related decomposable concepts.
+
+The schema defines how these are to be communicated/represented.
+
+Have a google of Taxonomy and schema
+</details>
+
+
